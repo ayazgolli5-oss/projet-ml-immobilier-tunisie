@@ -1,0 +1,36 @@
+{
+  "info": {
+    "name": "API Estimation immobilière Tunisie — Mini-projet ML",
+    "description": "Tests de l'API Flask. Lancer d'abord : python api/app.py",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [{ "key": "url", "value": "http://127.0.0.1:5000" }],
+  "item": [
+    { "name": "1. Santé de l'API", "request": { "method": "GET", "url": "{{url}}/api/health" } },
+    { "name": "2. Informations sur le modèle", "request": { "method": "GET", "url": "{{url}}/api/model-info" } },
+    {
+      "name": "3. Estimation — appartement à Hammamet",
+      "request": {
+        "method": "POST", "url": "{{url}}/api/predict",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"category\": \"Appartements\",\n  \"size\": 110,\n  \"room_count\": 3,\n  \"bathroom_count\": 1,\n  \"city\": \"Nabeul\",\n  \"region\": \"Hammamet\"\n}" }
+      }
+    },
+    {
+      "name": "4. Estimation — plusieurs biens",
+      "request": {
+        "method": "POST", "url": "{{url}}/api/predict",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "[\n  {\"category\": \"Appartements\", \"size\": 100, \"room_count\": 3, \"bathroom_count\": 1, \"city\": \"Tunis\", \"region\": \"La Marsa\"},\n  {\"category\": \"Maisons et Villas\", \"size\": 250, \"room_count\": 5, \"bathroom_count\": 2, \"city\": \"Le kef\", \"region\": \"Autres villes\"}\n]" }
+      }
+    },
+    {
+      "name": "5. Données invalides (400)",
+      "request": {
+        "method": "POST", "url": "{{url}}/api/predict",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"category\": \"Château\",\n  \"size\": 5,\n  \"room_count\": 2.5,\n  \"city\": \"Paris\"\n}" }
+      }
+    }
+  ]
+}

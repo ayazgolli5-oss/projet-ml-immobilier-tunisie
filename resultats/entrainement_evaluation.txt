@@ -1,0 +1,114 @@
+Chargement et nettoyage :
+
+Apprentissage : 2724 annonces | Test : 681 annonces (20% tirées au hasard, random_state=42)
+
+=== COMPARAISON DES MODÈLES (validation croisée 5 plis sur l'apprentissage) ===
+Régression linéaire              RMSE CV =  220 685 DT (± 24,638)   R² app. = 0.652   R² test = 0.589   
+Régression polynomiale (deg. 2)  RMSE CV =  219 253 DT (± 26,940)   R² app. = 0.661   R² test = 0.599   {'alpha': 0.1}
+KNN                              RMSE CV =  241 657 DT (± 20,205)   R² app. = 0.996   R² test = 0.557   {'n_neighbors': 5, 'weights': 'distance'}
+Arbre de décision                RMSE CV =  244 027 DT (± 15,900)   R² app. = 0.654   R² test = 0.473   {'max_depth': 6, 'min_samples_leaf': 5}
+Forêt aléatoire                  RMSE CV =  217 741 DT (± 17,245)   R² app. = 0.934   R² test = 0.579   {'max_features': 1.0, 'min_samples_leaf': 1}
+
+Meilleure RMSE en validation croisée : Forêt aléatoire (217 741 DT).
+Règle d'un écart-type : on retient le modèle LE PLUS SIMPLE dont la RMSE CV ne dépasse pas 234 986 DT (meilleure RMSE + son écart-type). Les écarts plus petits que la variabilité entre plis ne sont pas significatifs, et un modèle simple est plus interprétable et généralise mieux.
+>>> Modèle retenu : Régression linéaire
+    (choix fait sur la validation croisée, sans regarder le test, pour une évaluation finale impartiale)
+
+=== ÉVALUATION FINALE SUR LE TEST : Régression linéaire ===
+                          Apprentissage            Test
+Métrique                                               
+MAE (DT)                        107 024          99 966
+MSE (DT²)                47 768 760 781  35 065 997 702
+RMSE (DT)                       218 561         187 259
+R²                                0.652           0.589
+R² (échelle log)                  0.703           0.665
+Erreur relative médiane           23.8%           24.2%
+
+Interprétation :
+  - MAE = 99 966 DT : en moyenne, l'estimation s'écarte de cette somme du prix affiché, pour un prix moyen de 314 012 DT (32%).
+  - Erreur relative médiane = 24% : pour une annonce sur deux, l'écart est inférieur à ce pourcentage ; 43% des annonces sont estimées à moins de 20 % près.
+  - RMSE = 187 259 DT, nettement plus grande que la MAE : quelques grosses erreurs (surtout sur des villas chères) pèsent lourd, car la RMSE élève les écarts au carré.
+  - R² = 0.589 : le modèle explique 59% de la variance des prix (R² = 0.665 sur l'échelle log, celle de l'apprentissage).
+  - R² apprentissage 0.652 vs test 0.589 : écart faible, pas de surapprentissage.
+  - Limite : il s'agit de prix DEMANDÉS dans des annonces (pas de prix de vente réels), sans information sur l'étage, l'état, la vue, le standing ou l'année de construction. Une partie de l'écart ne peut donc pas être expliquée avec ces seules variables.
+
+Lecture du graphique résiduel :
+  - Moyenne des résidus (log) = -0.034 : quasi nulle, pas de biais global (le modèle ne surestime ni ne sous-estime systématiquement).
+  - En dinars, l'éventail des résidus s'élargit avec le prix (forme d'entonnoir) : une erreur de 10 % vaut 20 000 DT sur un appartement mais 100 000 DT sur une villa. En échelle log, la dispersion est plus régulière : c'est ce qui justifie d'avoir modélisé log(prix).
+  - Les queues de la distribution sont plus épaisses qu'une loi normale (Q-Q) : quelques annonces ont un prix très différent de leurs caractéristiques (erreur de saisie restante, bien d'exception, vendeur trop optimiste).
+  - Les plus grosses erreurs :
+               category    size  room_count    city         region     prix_reel   prix_predit
+1468  Maisons et Villas   350.0           4  Mahdia  Autres villes  1 900 000 DT    301 917 DT
+3388  Maisons et Villas   571.0           6   Tunis          Manar  2 200 000 DT    866 025 DT
+2692  Maisons et Villas   300.0           9  Nabeul          Korba  1 600 000 DT    378 345 DT
+2620  Maisons et Villas  1200.0           5  Nabeul       Hammamet    880 000 DT  2 014 575 DT
+432   Maisons et Villas   280.0           8  Ariana        Ghazela  1 450 000 DT    507 662 DT
+3228  Maisons et Villas   250.0           3   Tunis       La Marsa  1 500 000 DT    560 158 DT
+
+=== PARAMÈTRES DU MODÈLE RETENU : Régression linéaire ===
+Hyperparamètres (GridSearchCV) : aucun (la régression linéaire n'en a pas)
+
+Prix prédit d'un même appartement de 100 m², 3 pièces, 1 salle de bain selon le gouvernorat :
+             nb_annonces prix_reference
+city                                   
+Le kef                13      72 159 DT
+Kasserine             16      80 695 DT
+Gafsa                 11      92 097 DT
+Zaghouan              17      99 834 DT
+Siliana                6     101 767 DT
+Sfax                 126     102 198 DT
+Tataouine              6     103 718 DT
+Jendouba              16     103 868 DT
+Gabès                 24     104 278 DT
+Tozeur                 5     105 478 DT
+Sidi bouzid            7     107 436 DT
+Kairouan              24     121 583 DT
+Béja                  10     122 116 DT
+Médenine              41     126 171 DT
+La manouba           132     134 455 DT
+Bizerte               86     139 490 DT
+Ben arous            277     157 248 DT
+Nabeul               288     158 656 DT
+Mahdia                65     170 791 DT
+Monastir              80     180 389 DT
+Ariana               480     185 030 DT
+Sousse               484     198 641 DT
+Tunis                510     210 524 DT
+Rapport entre le plus cher et le moins cher : × 2.9
+
+Même appartement de 100 m², 3 pièces, 1 salle de bain, villes/quartiers les plus chers et les moins chers :
+              nb_annonces prix_reference
+region                                  
+Carthage               33     346 896 DT
+Le Kram                17     308 437 DT
+La Marsa               96     299 054 DT
+Kantaoui               27     283 354 DT
+Menzah                 50     236 313 DT
+Ennasr                 79     232 567 DT
+Sfax                   17     108 348 DT
+Raoued                 37     111 001 DT
+Fouchana               17     124 668 DT
+Oued Ellil             18     134 455 DT
+Sousse Riadh           31     147 785 DT
+El Mourouj             44     151 306 DT
+Ordonnée à l'origine (échelle log) : 12.2261 | 70 coefficients
+
+Variables numériques (effets à autres caractéristiques égales) :
+  log(surface)    coefficient brut = 0.752 -> élasticité : +10 % de surface = +7.4% sur le prix ; surface doublée = +68%
+  room_count      +1 = +2.8% sur le prix
+  bathroom_count  +1 = +18.5% sur le prix
+  Maison/villa vs appartement (même surface, même lieu) : -21%
+  -> Interprétation : la surface annoncée pour une maison inclut souvent le terrain ou des espaces moins valorisés ; à surface égale, le m² d'appartement (souvent en ville, neuf, avec ascenseur) se vend donc plus cher. Une salle de bain en plus signale un bien de meilleur standing, d'où son effet fort, alors qu'une pièce en plus à surface égale signifie seulement des pièces plus petites (effet faible).
+
+Lecture : le modèle est log(prix) = a + b·log(surface) + c·pièces + d·sdb + effets de type et de lieu. b est une élasticité ; les autres coefficients se lisent en % via exp(coef) − 1. Les coefficients des gouvernorats et des villes ne se lisent pas séparément (une ville est toujours dans le même gouvernorat) : on compare plutôt le prix prédit d'un même bien de référence placé dans chaque lieu.
+
+Importance par permutation (hausse de la RMSE de test quand la variable est mélangée) :
+size              142 645 DT
+region             38 000 DT
+city               20 438 DT
+bathroom_count     10 827 DT
+category            9 936 DT
+room_count            845 DT
+
+Modèle sauvegardé : model/modele_prix_immobilier.joblib (rechargement vérifié)
+Métadonnées : model/metadata.json

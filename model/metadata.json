@@ -1,0 +1,407 @@
+{
+  "nom_modele": "Régression linéaire",
+  "hyperparametres": {},
+  "date_entrainement": "2026-12-07T18:16:35",
+  "version_sklearn": "1.9.1",
+  "cible": "price (prix demandé en dinars tunisiens)",
+  "transformation_cible": "log (prédiction reconvertie en DT par exp)",
+  "n_apprentissage": 2724,
+  "n_test": 681,
+  "metriques_test": {
+    "MAE": 99966.1709,
+    "MSE": 35065997702.4306,
+    "RMSE": 187259.1725,
+    "R2": 0.5893,
+    "RMSE_log": 0.4203,
+    "R2_log": 0.6653,
+    "erreur_relative_mediane": 0.242
+  },
+  "variables_numeriques": [
+    {
+      "nom": "size",
+      "libelle": "Surface (m²)",
+      "min_donnees": 30.0,
+      "max_donnees": 1400.0,
+      "mediane": 146.0,
+      "min_autorise": 30,
+      "max_autorise": 1500,
+      "entier": false
+    },
+    {
+      "nom": "room_count",
+      "libelle": "Nombre de pièces",
+      "min_donnees": 1.0,
+      "max_donnees": 10.0,
+      "mediane": 3.0,
+      "min_autorise": 1,
+      "max_autorise": 10,
+      "entier": true
+    },
+    {
+      "nom": "bathroom_count",
+      "libelle": "Nombre de salles de bain",
+      "min_donnees": 1.0,
+      "max_donnees": 6.0,
+      "mediane": 1.0,
+      "min_autorise": 1,
+      "max_autorise": 8,
+      "entier": true
+    }
+  ],
+  "types_de_bien": [
+    "Appartements",
+    "Maisons et Villas"
+  ],
+  "gouvernorats": {
+    "Ariana": {
+      "nb_annonces": 480,
+      "prix_m2_median": 1886,
+      "villes": [
+        "Ariana",
+        "Ariana Ville",
+        "Borj Louzir",
+        "Chotrana",
+        "Ennasr",
+        "Ettadhamen",
+        "Ghazela",
+        "Jardins D'el Menzah",
+        "La Soukra",
+        "Mnihla",
+        "Raoued",
+        "Sidi Thabet",
+        "Autres villes"
+      ]
+    },
+    "Ben arous": {
+      "nb_annonces": 277,
+      "prix_m2_median": 1400,
+      "villes": [
+        "Ben arous",
+        "Boumhel",
+        "El Mourouj",
+        "Ezzahra",
+        "Fouchana",
+        "Hammam Chott",
+        "Hammam Lif",
+        "Medina Jedida",
+        "Mohamedia",
+        "Mornag",
+        "Mégrine",
+        "Radès",
+        "Autres villes"
+      ]
+    },
+    "Bizerte": {
+      "nb_annonces": 86,
+      "prix_m2_median": 1151,
+      "villes": [
+        "Bizerte",
+        "Bizerte Nord",
+        "Bizerte Sud",
+        "Ghar El Melh",
+        "Mateur",
+        "Menzel Bourguiba",
+        "Ras Jebel",
+        "Zarzouna",
+        "Autres villes"
+      ]
+    },
+    "Béja": {
+      "nb_annonces": 10,
+      "prix_m2_median": 1437,
+      "villes": [
+        "Amdoun",
+        "Béja",
+        "Béja Nord",
+        "Medjez el-Bab",
+        "Testour",
+        "Autres villes"
+      ]
+    },
+    "Gabès": {
+      "nb_annonces": 24,
+      "prix_m2_median": 724,
+      "villes": [
+        "Gabès",
+        "Gabès Médina",
+        "Gabès Ouest",
+        "Gabès Sud",
+        "Ghanouch",
+        "Métouia",
+        "Nouvelle Matmata",
+        "Autres villes"
+      ]
+    },
+    "Gafsa": {
+      "nb_annonces": 11,
+      "prix_m2_median": 793,
+      "villes": [
+        "El Guettar",
+        "Gafsa",
+        "Gafsa Nord",
+        "Gafsa Sud",
+        "Métlaoui",
+        "Autres villes"
+      ]
+    },
+    "Jendouba": {
+      "nb_annonces": 16,
+      "prix_m2_median": 1001,
+      "villes": [
+        "Ain Draham",
+        "Bou Salem",
+        "Jendouba",
+        "Tabarka",
+        "Autres villes"
+      ]
+    },
+    "Kairouan": {
+      "nb_annonces": 24,
+      "prix_m2_median": 964,
+      "villes": [
+        "El Ouslatia",
+        "Kairouan",
+        "Kairouan Nord",
+        "Kairouan Sud",
+        "Autres villes"
+      ]
+    },
+    "Kasserine": {
+      "nb_annonces": 16,
+      "prix_m2_median": 515,
+      "villes": [
+        "Fériana",
+        "Kasserine",
+        "Kasserine Nord",
+        "Kasserine Sud",
+        "Sbeïtla",
+        "Autres villes"
+      ]
+    },
+    "La manouba": {
+      "nb_annonces": 132,
+      "prix_m2_median": 1340,
+      "villes": [
+        "Borj El Amri",
+        "Denden",
+        "Djedeida",
+        "Douar Hicher",
+        "La manouba",
+        "Manouba Ville",
+        "Mornaguia",
+        "Oued Ellil",
+        "Tebourba",
+        "Autres villes"
+      ]
+    },
+    "Le kef": {
+      "nb_annonces": 13,
+      "prix_m2_median": 667,
+      "villes": [
+        "Djerissa",
+        "Kalâat Snan",
+        "Kef Est",
+        "Kef Ouest",
+        "Le kef",
+        "Tajerouine",
+        "Autres villes"
+      ]
+    },
+    "Mahdia": {
+      "nb_annonces": 65,
+      "prix_m2_median": 1333,
+      "villes": [
+        "Chebba",
+        "Ksour Essef",
+        "Mahdia",
+        "Autres villes"
+      ]
+    },
+    "Monastir": {
+      "nb_annonces": 80,
+      "prix_m2_median": 1464,
+      "villes": [
+        "Bekalta",
+        "Bembla",
+        "Jemmal",
+        "Ksar Hellal",
+        "Ksibet el-Médiouni",
+        "Moknine",
+        "Monastir",
+        "Ouerdanine",
+        "Sahline",
+        "Téboulba",
+        "Autres villes"
+      ]
+    },
+    "Médenine": {
+      "nb_annonces": 41,
+      "prix_m2_median": 1222,
+      "villes": [
+        "Ben Gardane",
+        "Djerba - Midoun",
+        "Djerba-Houmt Souk",
+        "Médenine",
+        "Médenine Nord",
+        "Médenine Sud",
+        "Zarzis",
+        "Autres villes"
+      ]
+    },
+    "Nabeul": {
+      "nb_annonces": 288,
+      "prix_m2_median": 1420,
+      "villes": [
+        "Béni Khiar",
+        "El Haouaria",
+        "Grombalia",
+        "Hammam Ghezèze",
+        "Hammamet",
+        "Hammamet Centre",
+        "Hammamet Nord",
+        "Korba",
+        "Kélibia",
+        "Menzel Temime",
+        "Mrezga",
+        "Nabeul",
+        "Soliman",
+        "Autres villes"
+      ]
+    },
+    "Sfax": {
+      "nb_annonces": 126,
+      "prix_m2_median": 903,
+      "villes": [
+        "Kerkennah",
+        "Mahrès",
+        "Menzel Chaker",
+        "Route Mehdia",
+        "Route Menzel Chaker",
+        "Route Soukra",
+        "Route Tunis",
+        "Route el Afrane",
+        "Route el Ain",
+        "Sakiet Eddaïer",
+        "Sakiet Ezzit",
+        "Sfax",
+        "Sfax Médina",
+        "Sfax Ville",
+        "Thyna",
+        "Autres villes"
+      ]
+    },
+    "Sidi bouzid": {
+      "nb_annonces": 7,
+      "prix_m2_median": 800,
+      "villes": [
+        "Regueb",
+        "Sidi Ali Ben Aoun",
+        "Sidi Bouzid Est",
+        "Sidi Bouzid Ouest",
+        "Autres villes"
+      ]
+    },
+    "Siliana": {
+      "nb_annonces": 6,
+      "prix_m2_median": 637,
+      "villes": [
+        "Makthar",
+        "Siliana Nord",
+        "Siliana Sud",
+        "Autres villes"
+      ]
+    },
+    "Sousse": {
+      "nb_annonces": 484,
+      "prix_m2_median": 1786,
+      "villes": [
+        "Akouda",
+        "Enfidha",
+        "Hammam Sousse",
+        "Hergla",
+        "Kalaâ Kebira",
+        "Kalaâ Sghira",
+        "Kantaoui",
+        "M'saken",
+        "Sahloul",
+        "Sidi Bou Ali",
+        "Sousse",
+        "Sousse Jawhara",
+        "Sousse Médina",
+        "Sousse Riadh",
+        "Sousse Sidi Abdelhamid",
+        "Zaouit-Ksibat Thrayett",
+        "Autres villes"
+      ]
+    },
+    "Tataouine": {
+      "nb_annonces": 6,
+      "prix_m2_median": 688,
+      "villes": [
+        "Ghomrassen",
+        "Tataouine Nord",
+        "Autres villes"
+      ]
+    },
+    "Tozeur": {
+      "nb_annonces": 5,
+      "prix_m2_median": 1250,
+      "villes": [
+        "Nefta",
+        "Tozeur",
+        "Autres villes"
+      ]
+    },
+    "Tunis": {
+      "nb_annonces": 510,
+      "prix_m2_median": 2154,
+      "villes": [
+        "Agba",
+        "Carthage",
+        "Centre Urbain Nord",
+        "Centre Ville - Lafayette",
+        "Cité El Khadra",
+        "El Kabaria",
+        "El Omrane supérieur",
+        "El Ouardia",
+        "Ettahrir",
+        "Ezzouhour",
+        "Hraïria",
+        "L'aouina",
+        "La Goulette",
+        "La Marsa",
+        "Le Bardo",
+        "Le Kram",
+        "Manar",
+        "Menzah",
+        "Mutuelleville",
+        "Médina",
+        "Sidi Bou Said",
+        "Sidi Daoud",
+        "Sidi El Béchir",
+        "Sidi Hassine",
+        "Séjoumi",
+        "Tunis",
+        "Autres villes"
+      ]
+    },
+    "Zaghouan": {
+      "nb_annonces": 17,
+      "prix_m2_median": 801,
+      "villes": [
+        "El Fahs",
+        "Ez-Zeriba",
+        "Zaghouan",
+        "Autres villes"
+      ]
+    }
+  },
+  "exemple": {
+    "category": "Appartements",
+    "size": 110,
+    "room_count": 3,
+    "bathroom_count": 1,
+    "city": "Nabeul",
+    "region": "Hammamet"
+  }
+}

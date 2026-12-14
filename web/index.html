@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estimateur immobilier — Tunisie</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="entete__contenu">
+      <div>
+        <h1>Estimateur de prix immobilier — Tunisie</h1>
+        <p class="sous-titre">Appartements et maisons à vendre · modèle entraîné sur les annonces de tayara.tn</p>
+      </div>
+      <div class="statut" id="statut" title="État de l'API">
+        <span class="statut__point"></span><span id="statut-texte">Connexion à l'API…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <form id="formulaire" class="carte formulaire" novalidate>
+      <h2>Votre bien</h2>
+
+      <fieldset>
+        <legend>Type de bien</legend>
+        <div class="choix-type">
+          <input type="radio" id="type-appart" name="category" value="Appartements" checked>
+          <label for="type-appart">🏢 Appartement</label>
+          <input type="radio" id="type-maison" name="category" value="Maisons et Villas">
+          <label for="type-maison">🏡 Maison / villa</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Caractéristiques</legend>
+        <div class="grille grille--3">
+          <div class="champ">
+            <label for="size">Surface (m²)</label>
+            <input type="number" id="size" name="size" min="30" max="1500" step="1" required>
+          </div>
+          <div class="champ">
+            <label for="room_count">Nombre de pièces</label>
+            <input type="number" id="room_count" name="room_count" min="1" max="10" step="1" required>
+            <small>S+2 = 3 pièces</small>
+          </div>
+          <div class="champ">
+            <label for="bathroom_count">Salles de bain</label>
+            <input type="number" id="bathroom_count" name="bathroom_count" min="1" max="8" step="1" required>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Emplacement</legend>
+        <div class="grille">
+          <div class="champ">
+            <label for="city">Gouvernorat</label>
+            <select id="city" name="city" required><option value="">Chargement…</option></select>
+            <small id="marche-gouv"></small>
+          </div>
+          <div class="champ">
+            <label for="region">Ville / quartier</label>
+            <select id="region" name="region" required disabled><option value="">Choisir d'abord un gouvernorat</option></select>
+            <small>« Autres villes » si la vôtre n'est pas listée</small>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="erreurs" id="erreurs" role="alert" hidden></div>
+
+      <div class="actions">
+        <button type="submit" class="bouton bouton--principal" id="bouton-estimer">Estimer le prix</button>
+        <button type="button" class="bouton" id="bouton-exemple">Exemple</button>
+        <button type="button" class="bouton bouton--discret" id="bouton-vider">Effacer</button>
+      </div>
+    </form>
+
+    <aside class="colonne-resultat">
+      <section class="carte resultat" id="resultat" aria-live="polite">
+        <h2>Prix estimé</h2>
+        <div class="resultat__vide" id="resultat-vide">
+          Décrivez le bien puis cliquez sur <strong>Estimer le prix</strong>.
+        </div>
+        <div class="resultat__contenu" id="resultat-contenu" hidden>
+          <p class="prix" id="prix">—</p>
+          <p class="prix-m2">soit <strong id="prix-m2">—</strong> le m²</p>
+          <div class="fourchette">
+            <div class="fourchette__barre"><span class="fourchette__point"></span></div>
+            <div class="fourchette__bornes"><span id="borne-basse">—</span><span id="borne-haute">—</span></div>
+            <p class="fourchette__texte">Fourchette indicative : environ 2 annonces sur 3 se situent dans cet intervalle.</p>
+          </div>
+          <p class="comparaison" id="comparaison"></p>
+          <ul class="avertissements" id="avertissements"></ul>
+        </div>
+      </section>
+
+      <section class="carte infos">
+        <h2>Le modèle</h2>
+        <dl class="infos__liste">
+          <div><dt>Algorithme</dt><dd id="info-modele">—</dd></div>
+          <div><dt>R² sur le test</dt><dd id="info-r2">—</dd></div>
+          <div><dt>Erreur relative médiane</dt><dd id="info-err">—</dd></div>
+          <div><dt>Annonces d'apprentissage</dt><dd id="info-n">—</dd></div>
+        </dl>
+      </section>
+
+      <details class="carte technique">
+        <summary>Voir la requête et la réponse JSON de l'API</summary>
+        <h3>Requête — POST /api/predict</h3>
+        <pre id="json-requete">—</pre>
+        <h3>Réponse</h3>
+        <pre id="json-reponse">—</pre>
+      </details>
+    </aside>
+  </main>
+
+  <footer class="pied">Mini-projet Machine Learning — ISI du Kef, L3, 2025-2026 · Données : Kaggle « Property Prices in Tunisia »</footer>
+  <script src="app.js"></script>
+</body>
+</html>

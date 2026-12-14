@@ -1,0 +1,182 @@
+
+==============================================================================
+1. DESCRIPTION DU JEU DE DONNÉES BRUT
+==============================================================================
+Source : Kaggle « Property Prices in Tunisia », annonces récupérées sur tayara.tn
+12748 annonces, 9 colonnes
+
+Aperçu :
+                                    category  room_count  bathroom_count   size      type     price    city         region  log_price
+0                         Terrains et Fermes        -1.0            -1.0   -1.0  À Vendre  100000.0  Ariana         Raoued   5.000000
+1                         Terrains et Fermes        -1.0            -1.0   -1.0  À Vendre  316000.0  Ariana  Autres villes   5.499687
+2                               Appartements         2.0             1.0   80.0   À Louer     380.0  Ariana  Autres villes   2.579784
+3                      Locations de vacances         1.0             1.0   90.0   À Louer      70.0  Ariana  Autres villes   1.845098
+4                               Appartements         2.0             2.0  113.0  À Vendre  170000.0  Ariana   Ariana Ville   5.230449
+5                      Locations de vacances         1.0             1.0   70.0   À Louer      80.0  Ariana  Autres villes   1.903090
+6                               Appartements         2.0             1.0  100.0   À Louer     670.0  Ariana    Borj Louzir   2.826075
+7  Magasins, Commerces et Locaux industriels         2.0             1.0   20.0   À Louer     650.0  Ariana    Borj Louzir   2.812913
+
+==============================================================================
+2. TYPES DE VARIABLES
+==============================================================================
+  category        str           7 valeurs distinctes  catégorielle — type de bien (7 catégories)
+  room_count      float64      19 valeurs distinctes  numérique discrète — nombre de pièces
+  bathroom_count  float64      11 valeurs distinctes  numérique discrète — nombre de salles de bain
+  size            float64     536 valeurs distinctes  numérique continue — surface en m²
+  type            str           2 valeurs distinctes  catégorielle — À Vendre / À Louer
+  price           float64    1104 valeurs distinctes  numérique continue — prix en dinars (CIBLE)
+  city            str          24 valeurs distinctes  catégorielle — gouvernorat (24 modalités)
+  region          str         257 valeurs distinctes  catégorielle — ville ou quartier (257 modalités)
+  log_price       float64    1104 valeurs distinctes  numérique — log10(price), simple transformation de la cible
+
+Répartition des annonces :
+type                                       À Louer  À Vendre  Total
+category                                                           
+Appartements                                  2811      1889   4700
+Bureaux et Plateaux                            405        56    461
+Colocations                                     62         3     65
+Locations de vacances                          295         3    298
+Magasins, Commerces et Locaux industriels      364       287    651
+Maisons et Villas                             1053      2105   3158
+Terrains et Fermes                               0      3415   3415
+Total                                         4990      7758  12748
+
+Remarque : log_price n'est pas une vraie variable explicative, c'est le prix lui-même (log10). L'utiliser donnerait au modèle la réponse : c'est une fuite de données. Elle est supprimée.
+
+==============================================================================
+3. VALEURS MANQUANTES
+==============================================================================
+Valeurs NaN : 0. Mais le jeu code les valeurs manquantes par -1 :
+                                            size  room_count  bathroom_count
+category                                                                    
+Appartements                                 0.0         0.0             0.0
+Bureaux et Plateaux                          0.0         0.0             0.0
+Colocations                                  0.0         0.0             0.0
+Locations de vacances                        0.0         0.0             0.0
+Magasins, Commerces et Locaux industriels    0.0         0.0             0.0
+Maisons et Villas                            0.0         0.0             0.0
+Terrains et Fermes                         100.0       100.0           100.0
+Toutes les valeurs -1 viennent des « Terrains et Fermes » (un terrain n'a ni pièces ni salle de bain, et sa surface n'est pas renseignée). Les appartements et maisons sont complets : aucune imputation n'est nécessaire sur notre périmètre.
+
+==============================================================================
+4. NETTOYAGE ET PÉRIMÈTRE DE L'ÉTUDE
+==============================================================================
+Périmètre : appartements et maisons/villas À VENDRE (marché le plus homogène ; les loyers sont mensuels et les terrains n'ont pas de surface).
+
+Prix les plus élevés avant nettoyage (erreurs de saisie évidentes) :
+                category    size         price        city         region
+11453  Maisons et Villas  1150.0  4.000000e+09       Tunis  Mutuelleville
+5733   Maisons et Villas  1000.0  1.000000e+09    Médenine       Médenine
+11295  Maisons et Villas   337.0  7.000000e+08       Tunis  Autres villes
+5207   Maisons et Villas   400.0  5.500000e+08  La manouba   Douar Hicher
+5027   Maisons et Villas   330.0  5.200000e+08  La manouba  Autres villes
+-> 4 milliards de DT pour une maison : prix probablement saisi en millimes.
+
+Prix les plus bas :
+                category    size    price        city          region
+4516   Maisons et Villas   125.0  10000.0   Kasserine  Kasserine Nord
+10956  Maisons et Villas  1000.0  10000.0       Tunis        Carthage
+4976   Maisons et Villas   140.0  11000.0  La manouba   Autres villes
+2903        Appartements    90.0  11111.0   Ben arous           Radès
+4074   Maisons et Villas   170.0  11111.0       Gabès         Métouia
+-> 10 000 DT pour 1 000 m² à Carthage : acompte ou prix au m² saisi par erreur.
+
+Règles appliquées : prix entre 30 000 DT et 5 000 000 DT ; surface entre 30 et 1500 m² ; prix au m² entre 200 et 8000 DT ; au plus 10 pièces.
+
+Étapes du nettoyage :
+  Jeu de données brut                                         12748
+  Annonces de vente uniquement (locations retirées)            7758
+  Appartements et maisons/villas uniquement                    3994
+  Sans valeur manquante (codée -1)                             3994
+  Sans doublons (annonces publiées plusieurs fois)             3612
+  Sans valeurs aberrantes (prix, surface, prix/m², pièces)     3405
+
+Jeu final : 3405 annonces (85% des ventes d'appartements et maisons).
+
+==============================================================================
+5. VARIABLE CIBLE : LE PRIX
+==============================================================================
+Moyenne : 336 561 DT   Médiane : 230 000 DT
+Min : 30 000 DT   Max : 4 800 000 DT
+Asymétrie : 4.42 (prix)  ->  0.46 (log du prix)
+Le prix est très étalé vers la droite (quelques villas très chères). Son logarithme est presque symétrique : le modèle apprendra log(prix).
+
+Prix médian par type de bien :
+                   count    median
+category                          
+Appartements        1654  205000.0
+Maisons et Villas   1751  270000.0
+
+==============================================================================
+6. RELATIONS ENTRE VARIABLES ET CORRÉLATIONS
+==============================================================================
+Corrélations de Pearson :
+                 size  room_count  bathroom_count  price  log_size  log_price
+size            1.000       0.485           0.444  0.646     0.915      0.633
+room_count      0.485       1.000           0.564  0.380     0.570      0.421
+bathroom_count  0.444       0.564           1.000  0.489     0.488      0.546
+price           0.646       0.380           0.489  1.000     0.608      0.840
+log_size        0.915       0.570           0.488  0.608     1.000      0.682
+log_price       0.633       0.421           0.546  0.840     0.682      1.000
+
+Corrélation surface / prix : 0.65 ; log(surface) / log(prix) : 0.68
+En échelle log-log, la corrélation est un peu plus forte et surtout le nuage devient régulier : la dispersion ne grossit plus avec la taille du bien et les grandes villas n'écrasent plus le reste (fig06). Le prix suit une loi puissance de la surface : on utilisera log(surface) pour prédire log(prix).
+Pièces / surface : r = 0.49 ; salles de bain / surface : r = 0.44. Variables liées mais pas redondantes (|r| < 0.8) : on les garde toutes.
+
+==============================================================================
+7. EFFET DE LA LOCALISATION
+==============================================================================
+Prix médian au m² par gouvernorat :
+             count  median
+city                      
+Tunis          636  2154.0
+Ariana         634  1875.0
+Sousse         595  1800.0
+Monastir        95  1500.0
+Ben arous      344  1395.0
+Nabeul         358  1392.0
+Mahdia          91  1333.0
+Béja            11  1311.0
+La manouba     163  1296.0
+Tozeur           5  1250.0
+Médenine        46  1122.0
+Bizerte        109  1118.0
+Jendouba        20  1001.0
+Kairouan        26   964.0
+Sfax           151   919.0
+Zaghouan        21   917.0
+Gafsa           14   826.0
+Gabès           33   820.0
+Sidi bouzid      8   775.0
+Tataouine        6   688.0
+Le kef          16   641.0
+Siliana          6   637.0
+Kasserine       17   543.0
+
+Du simple au 4.0 entre le gouvernorat le plus cher (Tunis) et le moins cher (Kasserine). Les gouvernorats côtiers et le Grand Tunis sont les plus chers. Attention : certains gouvernorats de l'intérieur ont moins de 20 annonces, leurs médianes sont donc moins fiables.
+
+Villes/quartiers les plus chers au m² (au moins 20 annonces) :
+                     count  median
+region                            
+Carthage                36  3315.0
+Kantaoui                36  2818.0
+La Marsa               120  2809.0
+Akouda                  49  2400.0
+Ennasr                 109  2293.0
+Tunis                   35  2167.0
+Jardins D'el Menzah     39  2154.0
+Menzah                  60  2134.0
+La Soukra              142  2134.0
+L'aouina               107  2075.0
+
+À l'intérieur d'un même gouvernorat, le quartier compte aussi (ex. La Marsa ou Carthage contre d'autres quartiers de Tunis) : on garde donc la ville/quartier (regroupée en « autres » sous 15 annonces).
+
+==============================================================================
+8. CHOIX DES VARIABLES DU MODÈLE
+==============================================================================
+Variables retenues et justification :
+  - size (surface) : variable la plus liée au prix ; utilisée en log.
+  - room_count, bathroom_count : apportent une information de confort en plus de la surface.
+  - category : à surface égale, une maison/villa (avec terrain) n'a pas le même prix qu'un appartement.
+  - city (gouvernorat) et region (ville/quartier) : la localisation fait varier le prix au m² du simple au quadruple.
+Variables écartées : type (constant après filtrage), log_price (fuite de données).

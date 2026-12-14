@@ -1,0 +1,682 @@
+,prix_reel,prix_predit,residu,size,room_count,bathroom_count,category,city,region
+291,530000.0,464050.0,65950.0,200.0,3,2,Appartements,Ariana,Ennasr
+736,129000.0,115647.0,13353.0,73.0,1,1,Appartements,Ben arous,Medina Jedida
+2098,260000.0,298031.0,-38031.0,134.0,2,2,Appartements,Sousse,Sahloul
+432,1450000.0,507662.0,942338.0,280.0,8,3,Maisons et Villas,Ariana,Ghazela
+479,320000.0,338065.0,-18065.0,250.0,4,2,Maisons et Villas,Ariana,Autres villes
+764,125000.0,141256.0,-16256.0,90.0,2,1,Appartements,Ben arous,Hammam Lif
+501,350000.0,446880.0,-96880.0,160.0,3,3,Appartements,Ariana,La Soukra
+2949,180000.0,172919.0,7081.0,52.0,1,1,Appartements,Tunis,La Marsa
+1615,200000.0,166648.0,33352.0,90.0,3,1,Appartements,Monastir,Monastir
+2103,135000.0,181786.0,-46786.0,87.0,2,1,Appartements,Sousse,Sahloul
+3357,290000.0,226818.0,63182.0,115.0,2,1,Appartements,Tunis,L'aouina
+551,420000.0,545646.0,-125646.0,198.0,3,3,Appartements,Ariana,Ennasr
+1614,100000.0,83401.0,16599.0,80.0,2,1,Maisons et Villas,Monastir,Moknine
+1740,275000.0,300126.0,-25126.0,145.0,2,2,Appartements,Sousse,Sousse Jawhara
+3384,95000.0,191501.0,-96501.0,86.0,3,1,Appartements,Tunis,Le Bardo
+621,200000.0,203801.0,-3801.0,305.0,3,1,Maisons et Villas,Ariana,Raoued
+1138,108000.0,92097.0,15903.0,100.0,3,1,Appartements,Gafsa,Gafsa Sud
+2195,700000.0,918178.0,-218178.0,570.0,5,3,Maisons et Villas,Sousse,Sousse
+1272,380000.0,430039.0,-50039.0,500.0,4,2,Maisons et Villas,La manouba,Mornaguia
+170,170000.0,148054.0,21946.0,60.0,2,1,Appartements,Ariana,La Soukra
+2947,250000.0,173773.0,76227.0,90.0,3,1,Appartements,Tunis,Autres villes
+229,600000.0,377976.0,222024.0,207.0,3,2,Maisons et Villas,Ariana,Ennasr
+1778,500000.0,489337.0,10663.0,318.0,3,3,Maisons et Villas,Sousse,Hergla
+1611,278000.0,238686.0,39314.0,279.0,6,1,Maisons et Villas,Monastir,Sayada-Lamta-Bou Hajar
+847,120000.0,124810.0,-4810.0,100.0,3,1,Maisons et Villas,Ben arous,Mohamedia
+1366,165000.0,133688.0,31312.0,130.0,4,1,Maisons et Villas,La manouba,Oued Ellil
+298,270000.0,198957.0,71043.0,200.0,2,1,Maisons et Villas,Ariana,Borj Louzir
+2270,120000.0,106177.0,13823.0,110.0,4,2,Maisons et Villas,Sfax,Sfax Ville
+144,850000.0,1018558.0,-168558.0,482.0,5,4,Maisons et Villas,Ariana,La Soukra
+2942,340000.0,304356.0,35644.0,140.0,3,1,Appartements,Tunis,Menzah
+32,140000.0,104201.0,35799.0,125.0,3,1,Maisons et Villas,Ariana,Raoued
+1406,200000.0,140417.0,59583.0,80.0,2,1,Appartements,Mahdia,Mahdia
+2955,450000.0,442638.0,7362.0,250.0,3,2,Maisons et Villas,Tunis,Menzah
+51,158000.0,136420.0,21580.0,56.0,1,1,Appartements,Ariana,Jardins D'el Menzah
+1412,249000.0,247946.0,1054.0,136.0,2,2,Appartements,Mahdia,Mahdia
+2713,165000.0,198422.0,-33422.0,190.0,2,1,Maisons et Villas,Nabeul,Hammamet
+840,210000.0,113633.0,96367.0,90.0,3,1,Maisons et Villas,Ben arous,Medina Jedida
+1392,275000.0,264797.0,10203.0,143.0,3,2,Appartements,Mahdia,Mahdia
+2353,62000.0,185639.0,-123639.0,240.0,3,2,Maisons et Villas,Sfax,Thyna
+2649,128000.0,514896.0,-386896.0,250.0,6,4,Maisons et Villas,Nabeul,Nabeul
+393,120000.0,125843.0,-5843.0,80.0,2,1,Appartements,Ariana,Borj Louzir
+183,900000.0,635942.0,264058.0,311.0,6,3,Maisons et Villas,Ariana,La Soukra
+3240,980000.0,733167.0,246833.0,448.0,3,1,Maisons et Villas,Tunis,La Marsa
+3117,290000.0,316154.0,-26154.0,122.0,2,2,Appartements,Tunis,Menzah
+2547,230000.0,236647.0,-6647.0,201.0,3,1,Maisons et Villas,Nabeul,Grombalia
+1322,190000.0,162560.0,27440.0,175.0,3,1,Maisons et Villas,La manouba,Oued Ellil
+70,400000.0,180484.0,219516.0,100.0,4,1,Appartements,Ariana,Autres villes
+257,135000.0,237923.0,-102923.0,190.0,4,1,Maisons et Villas,Ariana,Mnihla
+239,250000.0,226143.0,23857.0,100.0,2,1,Appartements,Ariana,Ennasr
+3294,100000.0,175511.0,-75511.0,120.0,3,1,Maisons et Villas,Tunis,Sidi Hassine
+1545,155000.0,126867.0,28133.0,65.0,2,1,Appartements,Monastir,Monastir
+927,850000.0,1240526.0,-390526.0,1150.0,9,2,Maisons et Villas,Ben arous,Radès
+1106,550000.0,445883.0,104117.0,670.0,6,2,Maisons et Villas,Gabès,Gabès Sud
+3329,250000.0,284941.0,-34941.0,90.0,3,1,Appartements,Tunis,Le Kram
+1651,260000.0,343363.0,-83363.0,134.0,2,1,Appartements,Sousse,Kantaoui
+2372,112000.0,106997.0,5003.0,150.0,2,1,Maisons et Villas,Sfax,Route Menzel Chaker
+812,169000.0,181790.0,-12790.0,113.0,2,1,Appartements,Ben arous,Boumhel
+1091,250000.0,281671.0,-31671.0,200.0,5,2,Maisons et Villas,Bizerte,Bizerte Nord
+2742,330000.0,500990.0,-170990.0,230.0,8,4,Maisons et Villas,Nabeul,Menzel Bouzelfa
+2891,290000.0,325574.0,-35574.0,180.0,9,2,Maisons et Villas,Tunis,Autres villes
+1253,235000.0,146775.0,88225.0,150.0,4,1,Maisons et Villas,La manouba,Mornaguia
+299,220000.0,245100.0,-25100.0,113.0,3,1,Appartements,Ariana,La Soukra
+2315,650000.0,355415.0,294585.0,684.0,5,1,Maisons et Villas,Sfax,Autres villes
+964,430000.0,121362.0,308638.0,100.0,2,1,Maisons et Villas,Ben arous,Ben arous
+1135,140000.0,129743.0,10257.0,230.0,2,1,Maisons et Villas,Gafsa,Autres villes
+765,220000.0,343009.0,-123009.0,230.0,6,3,Maisons et Villas,Ben arous,El Mourouj
+871,195000.0,168933.0,26067.0,110.0,3,1,Appartements,Ben arous,Ezzahra
+184,120000.0,92036.0,27964.0,110.0,2,1,Maisons et Villas,Ariana,Raoued
+2595,80000.0,160279.0,-80279.0,110.0,3,2,Maisons et Villas,Nabeul,Hammamet
+52,300000.0,337629.0,-37629.0,136.0,2,2,Appartements,Ariana,Ennasr
+2818,500000.0,642478.0,-142478.0,300.0,3,2,Maisons et Villas,Tunis,La Marsa
+3303,380000.0,484919.0,-104919.0,200.0,4,2,Appartements,Tunis,Menzah
+1945,275000.0,261374.0,13626.0,141.0,2,1,Appartements,Sousse,Sahloul
+3310,1600000.0,679337.0,920663.0,518.0,6,2,Maisons et Villas,Tunis,La Goulette
+1656,350000.0,177631.0,172369.0,75.0,10,4,Maisons et Villas,Sousse,Sousse Médina
+2599,130000.0,230701.0,-100701.0,130.0,7,2,Maisons et Villas,Nabeul,Nabeul
+3137,480000.0,490439.0,-10439.0,275.0,4,2,Appartements,Tunis,Autres villes
+295,375000.0,309893.0,65107.0,170.0,3,2,Appartements,Ariana,Autres villes
+1011,230000.0,271415.0,-41415.0,328.0,4,1,Maisons et Villas,Bizerte,Autres villes
+787,140000.0,164144.0,-24144.0,90.0,3,1,Appartements,Ben arous,Radès
+3128,695000.0,803221.0,-108221.0,237.0,3,3,Appartements,Tunis,La Marsa
+2670,1800000.0,1084684.0,715316.0,900.0,5,3,Maisons et Villas,Nabeul,Hammamet Nord
+1061,95000.0,132081.0,-37081.0,93.0,3,1,Appartements,Bizerte,Ras Jebel
+17,620000.0,479186.0,140814.0,400.0,5,2,Maisons et Villas,Ariana,Chotrana
+1073,600000.0,372700.0,227300.0,320.0,3,3,Maisons et Villas,Bizerte,Bizerte
+2554,140000.0,209276.0,-69276.0,150.0,2,1,Appartements,Nabeul,Hammamet
+1767,185000.0,208041.0,-23041.0,90.0,2,1,Appartements,Sousse,Akouda
+315,175000.0,120561.0,54439.0,63.0,2,1,Appartements,Ariana,Autres villes
+2381,120000.0,102450.0,17550.0,131.0,2,1,Maisons et Villas,Sfax,Sfax
+1444,280000.0,266906.0,13094.0,150.0,2,2,Appartements,Mahdia,Mahdia
+3126,330000.0,334498.0,-4498.0,160.0,4,2,Appartements,Tunis,La Goulette
+1929,350000.0,220715.0,129285.0,150.0,3,2,Appartements,Sousse,Sousse Médina
+1001,220000.0,371418.0,-151418.0,500.0,3,1,Maisons et Villas,Bizerte,Ras Jebel
+2496,280000.0,842930.0,-562930.0,1000.0,3,2,Maisons et Villas,Nabeul,Hammamet
+2466,125000.0,202894.0,-77894.0,145.0,4,2,Maisons et Villas,Nabeul,Hammamet
+2242,180000.0,80082.0,99918.0,80.0,2,1,Appartements,Zaghouan,Autres villes
+2871,370000.0,405015.0,-35015.0,124.0,2,2,Appartements,Tunis,La Marsa
+2196,220000.0,293624.0,-73624.0,170.0,3,1,Appartements,Sousse,Sousse Jawhara
+2726,120000.0,170823.0,-50823.0,150.0,3,1,Maisons et Villas,Nabeul,Hammamet
+1022,160000.0,180660.0,-20660.0,110.0,3,1,Appartements,Bizerte,Bizerte Nord
+26,1000000.0,1488399.0,-488399.0,1000.0,5,3,Maisons et Villas,Ariana,La Soukra
+2872,95000.0,147435.0,-52435.0,70.0,3,1,Appartements,Tunis,Ettahrir
+1003,115000.0,138656.0,-23656.0,140.0,2,1,Maisons et Villas,Bizerte,Bizerte Sud
+238,175000.0,149346.0,25654.0,63.0,1,1,Appartements,Ariana,La Soukra
+321,110000.0,182078.0,-72078.0,109.0,2,1,Appartements,Ariana,Autres villes
+414,250000.0,190771.0,59229.0,110.0,2,1,Appartements,Ariana,Ghazela
+2345,85000.0,79142.0,5858.0,100.0,3,1,Maisons et Villas,Sfax,Autres villes
+817,129000.0,164734.0,-35734.0,95.0,2,1,Appartements,Ben arous,Hammam Chott
+486,630000.0,479186.0,150814.0,400.0,5,2,Maisons et Villas,Ariana,Chotrana
+3160,220000.0,250211.0,-30211.0,137.0,3,2,Maisons et Villas,Tunis,L'aouina
+322,380000.0,562821.0,-182821.0,426.0,6,2,Maisons et Villas,Ariana,Ariana
+2697,200000.0,323059.0,-123059.0,350.0,3,1,Maisons et Villas,Nabeul,Hammamet
+3383,88000.0,243771.0,-155771.0,97.0,3,2,Appartements,Tunis,Tunis
+30,400000.0,853118.0,-453118.0,1000.0,5,1,Maisons et Villas,Ariana,Sidi Thabet
+1270,75000.0,131557.0,-56557.0,99.0,3,1,Appartements,La manouba,Douar Hicher
+1462,110000.0,275246.0,-165246.0,190.0,5,2,Maisons et Villas,Mahdia,Mahdia
+203,110000.0,123286.0,-13286.0,75.0,3,1,Appartements,Ariana,Borj Louzir
+1114,150000.0,192972.0,-42972.0,220.0,6,2,Maisons et Villas,Gabès,Métouia
+1175,530000.0,346725.0,183275.0,404.0,6,2,Maisons et Villas,Kairouan,Autres villes
+139,180000.0,154008.0,25992.0,60.0,2,1,Appartements,Ariana,Ennasr
+134,130000.0,257846.0,-127846.0,417.0,3,1,Maisons et Villas,Ariana,Raoued
+670,95000.0,133898.0,-38898.0,85.0,3,1,Appartements,Ben arous,El Mourouj
+2585,700000.0,157789.0,542211.0,100.0,5,2,Maisons et Villas,Nabeul,Hammamet
+1298,90000.0,224821.0,-134821.0,250.0,5,1,Maisons et Villas,La manouba,Oued Ellil
+2517,360000.0,232126.0,127874.0,180.0,3,2,Maisons et Villas,Nabeul,Hammamet
+3199,1000000.0,450311.0,549689.0,436.0,2,1,Maisons et Villas,Tunis,El Omrane
+785,85000.0,139111.0,-54111.0,115.0,4,1,Maisons et Villas,Ben arous,Autres villes
+1104,150000.0,82038.0,67962.0,76.0,4,2,Maisons et Villas,Gabès,Gabès
+1424,630000.0,241078.0,388922.0,250.0,5,2,Maisons et Villas,Mahdia,Autres villes
+1044,190000.0,160454.0,29546.0,170.0,2,1,Maisons et Villas,Bizerte,Ras Jebel
+2819,185000.0,339067.0,-154067.0,129.0,3,2,Appartements,Tunis,Menzah
+1499,330000.0,227037.0,102963.0,220.0,5,2,Maisons et Villas,Médenine,Djerba-Houmt Souk
+3237,120000.0,135215.0,-15215.0,60.0,1,1,Appartements,Tunis,L'aouina
+2933,310000.0,297776.0,12224.0,127.0,3,2,Appartements,Tunis,L'aouina
+457,200000.0,538808.0,-338808.0,500.0,1,1,Appartements,Ariana,Chotrana
+2655,520000.0,466341.0,53659.0,350.0,4,3,Maisons et Villas,Nabeul,Hammamet
+2823,85000.0,186444.0,-101444.0,100.0,4,2,Maisons et Villas,Tunis,El Ouardia
+3019,170000.0,195514.0,-25514.0,128.0,6,1,Maisons et Villas,Tunis,Autres villes
+578,81000.0,129018.0,-48018.0,72.0,2,1,Appartements,Ariana,Chotrana
+2543,190000.0,200351.0,-10351.0,148.0,3,2,Maisons et Villas,Nabeul,Hammamet
+192,100000.0,143965.0,-43965.0,60.0,1,1,Appartements,Ariana,La Soukra
+1231,110000.0,163929.0,-53929.0,102.0,4,2,Appartements,La manouba,Douar Hicher
+2288,130000.0,232154.0,-102154.0,390.0,4,1,Maisons et Villas,Sfax,Kerkennah
+2994,580000.0,493581.0,86419.0,260.0,4,3,Maisons et Villas,Tunis,L'aouina
+2453,150000.0,100672.0,49328.0,80.0,1,1,Maisons et Villas,Nabeul,Hammamet
+557,250000.0,262835.0,-12835.0,124.0,3,1,Appartements,Ariana,La Soukra
+567,125000.0,101051.0,23949.0,120.0,3,1,Maisons et Villas,Ariana,Raoued
+1714,220000.0,277597.0,-57597.0,101.0,2,1,Appartements,Sousse,Kantaoui
+1721,800000.0,816954.0,-16954.0,600.0,6,2,Maisons et Villas,Sousse,Sahloul
+2785,620000.0,532936.0,87064.0,320.0,3,2,Maisons et Villas,Tunis,Menzah
+439,800000.0,1214754.0,-414754.0,1325.0,3,2,Maisons et Villas,Ariana,Ariana
+794,370000.0,217540.0,152460.0,150.0,3,2,Maisons et Villas,Ben arous,Boumhel
+756,170000.0,177679.0,-7679.0,100.0,3,1,Appartements,Ben arous,Radès
+3086,650000.0,441537.0,208463.0,134.0,3,2,Appartements,Tunis,La Marsa
+314,220000.0,244607.0,-24607.0,111.0,2,1,Appartements,Ariana,Ennasr
+3153,900000.0,1015419.0,-115419.0,520.0,5,4,Maisons et Villas,Tunis,Tunis
+1694,200000.0,115422.0,84578.0,112.0,2,1,Maisons et Villas,Sousse,Bouficha
+3207,175000.0,175706.0,-706.0,85.0,1,1,Appartements,Tunis,L'aouina
+1641,75000.0,122371.0,-47371.0,92.0,2,1,Appartements,Sousse,Autres villes
+1251,170000.0,121582.0,48418.0,112.0,6,1,Maisons et Villas,La manouba,Autres villes
+1457,180000.0,96590.0,83410.0,100.0,3,1,Maisons et Villas,Mahdia,Autres villes
+1220,130000.0,178656.0,-48656.0,102.0,3,1,Appartements,La manouba,La manouba
+761,120000.0,127411.0,-7411.0,80.0,2,1,Appartements,Ben arous,Medina Jedida
+450,320000.0,361846.0,-41846.0,180.0,3,1,Appartements,Ariana,Ennasr
+907,190000.0,204768.0,-14768.0,120.0,2,2,Appartements,Ben arous,Medina Jedida
+2741,135000.0,125472.0,9528.0,66.0,2,1,Appartements,Nabeul,Mrezga
+3031,195000.0,121123.0,73877.0,60.0,1,1,Appartements,Tunis,Autres villes
+1362,50000.0,109906.0,-59906.0,110.0,2,1,Maisons et Villas,La manouba,Tebourba
+1173,65000.0,127722.0,-62722.0,150.0,3,1,Maisons et Villas,Kairouan,Autres villes
+2653,160000.0,207763.0,-47763.0,130.0,4,2,Maisons et Villas,Nabeul,Kélibia
+839,110000.0,144480.0,-34480.0,75.0,7,2,Maisons et Villas,Ben arous,Boumhel
+1866,350000.0,326351.0,23649.0,210.0,3,2,Maisons et Villas,Sousse,Hammam Sousse
+80,245000.0,251430.0,-6430.0,120.0,3,2,Appartements,Ariana,Ariana
+3027,950000.0,1646350.0,-696350.0,950.0,8,3,Maisons et Villas,Tunis,Menzah
+1791,155000.0,135537.0,19463.0,60.0,1,1,Appartements,Sousse,Sousse
+93,570000.0,424123.0,145877.0,187.0,3,2,Appartements,Ariana,La Soukra
+2478,310000.0,602602.0,-292602.0,640.0,3,2,Maisons et Villas,Nabeul,Hammamet
+742,228000.0,182613.0,45387.0,122.0,3,1,Appartements,Ben arous,Mégrine
+1660,250000.0,233068.0,16932.0,150.0,4,1,Maisons et Villas,Sousse,Sousse
+1510,180000.0,337088.0,-157088.0,500.0,4,1,Maisons et Villas,Médenine,Autres villes
+1034,220000.0,221584.0,-1584.0,130.0,8,2,Maisons et Villas,Bizerte,Bizerte Nord
+1422,57000.0,152893.0,-95893.0,185.0,2,1,Maisons et Villas,Mahdia,Chebba
+2379,220000.0,110226.0,109774.0,120.0,3,2,Maisons et Villas,Sfax,Route Tunis
+2292,220000.0,98635.0,121365.0,120.0,3,1,Maisons et Villas,Sfax,Sfax
+1937,205000.0,213402.0,-8402.0,110.0,3,1,Appartements,Sousse,Hammam Sousse
+2996,182000.0,204188.0,-22188.0,100.0,2,1,Appartements,Tunis,L'aouina
+1436,530000.0,355696.0,174304.0,404.0,6,2,Maisons et Villas,Mahdia,Autres villes
+358,161000.0,121586.0,39414.0,64.0,1,1,Appartements,Ariana,Ariana Ville
+693,130000.0,198051.0,-68051.0,110.0,4,2,Appartements,Ben arous,El Mourouj
+194,150000.0,249247.0,-99247.0,225.0,2,1,Maisons et Villas,Ariana,Autres villes
+1532,110000.0,226290.0,-116290.0,280.0,4,1,Maisons et Villas,Monastir,Moknine
+781,120000.0,130200.0,-10200.0,85.0,2,1,Appartements,Ben arous,El Mourouj
+2421,790000.0,722480.0,67520.0,500.0,4,4,Maisons et Villas,Nabeul,Hammamet
+1467,200000.0,221999.0,-21999.0,200.0,2,1,Maisons et Villas,Mahdia,Mahdia
+2488,265000.0,204058.0,60942.0,190.0,3,1,Maisons et Villas,Nabeul,Hammamet
+1399,95000.0,103010.0,-8010.0,55.0,1,1,Appartements,Mahdia,Mahdia
+2998,590000.0,732123.0,-142123.0,172.0,3,3,Appartements,Tunis,Carthage
+2189,800000.0,525475.0,274525.0,400.0,3,2,Maisons et Villas,Sousse,Sousse Jawhara
+1941,392000.0,405138.0,-13138.0,155.0,3,3,Appartements,Sousse,Sahloul
+166,330000.0,258166.0,71834.0,126.0,2,1,Appartements,Ariana,Jardins D'el Menzah
+2477,250000.0,544088.0,-294088.0,700.0,3,1,Maisons et Villas,Nabeul,Hammamet
+642,260000.0,274816.0,-14816.0,398.0,4,1,Maisons et Villas,Béja,Autres villes
+857,600000.0,639045.0,-39045.0,441.0,5,3,Maisons et Villas,Ben arous,Radès
+3063,300000.0,480626.0,-180626.0,150.0,3,2,Appartements,Tunis,La Marsa
+2033,65000.0,127171.0,-62171.0,85.0,2,1,Appartements,Sousse,Sousse Riadh
+897,105000.0,155747.0,-50747.0,92.0,2,1,Appartements,Ben arous,Boumhel
+1123,180000.0,101723.0,78277.0,105.0,3,2,Maisons et Villas,Gabès,Gabès Médina
+1706,580000.0,467355.0,112645.0,400.0,3,1,Maisons et Villas,Sousse,Sahloul
+1826,236000.0,202804.0,33196.0,87.0,2,1,Appartements,Sousse,Akouda
+3400,160000.0,198565.0,-38565.0,104.0,3,1,Appartements,Tunis,Hraïria
+402,370000.0,447995.0,-77995.0,250.0,4,2,Maisons et Villas,Ariana,Ennasr
+2764,80000.0,141021.0,-61021.0,75.0,2,1,Appartements,Nabeul,Nabeul
+2621,510000.0,297178.0,212822.0,250.0,3,2,Maisons et Villas,Nabeul,Hammamet
+2023,250000.0,248771.0,1229.0,140.0,2,1,Appartements,Sousse,Hammam Sousse
+1503,840000.0,1008941.0,-168941.0,840.0,5,5,Maisons et Villas,Médenine,Autres villes
+2834,220000.0,176841.0,43159.0,130.0,2,1,Maisons et Villas,Tunis,Autres villes
+1057,65000.0,176306.0,-111306.0,200.0,1,1,Maisons et Villas,Bizerte,Bizerte
+3302,90000.0,223251.0,-133251.0,147.0,3,1,Maisons et Villas,Tunis,Tunis
+1356,125000.0,158449.0,-33449.0,100.0,3,1,Appartements,La manouba,Denden
+1666,650000.0,471678.0,178322.0,300.0,5,2,Maisons et Villas,Sousse,Sahloul
+2762,235000.0,106473.0,128527.0,80.0,3,1,Maisons et Villas,Nabeul,Hammamet
+174,330000.0,337048.0,-7048.0,170.0,2,1,Appartements,Ariana,Ennasr
+527,680000.0,686998.0,-6998.0,360.0,6,4,Maisons et Villas,Ariana,Ghazela
+2623,125000.0,148035.0,-23035.0,80.0,2,1,Appartements,Nabeul,Nabeul
+309,485000.0,549786.0,-64786.0,200.0,3,3,Appartements,Ariana,Ennasr
+2659,380000.0,460959.0,-80959.0,416.0,5,2,Maisons et Villas,Nabeul,Hammamet
+3286,174800.0,161522.0,13278.0,76.0,1,1,Appartements,Tunis,L'aouina
+1590,75000.0,139863.0,-64863.0,74.0,2,1,Appartements,Monastir,Monastir
+196,420000.0,457890.0,-37890.0,200.0,4,2,Appartements,Ariana,Jardins D'el Menzah
+2483,550000.0,555970.0,-5970.0,575.0,3,2,Maisons et Villas,Nabeul,Hammamet
+102,760000.0,851780.0,-91780.0,380.0,5,4,Maisons et Villas,Ariana,La Soukra
+3042,250000.0,269960.0,-19960.0,115.0,4,1,Appartements,Tunis,Menzah
+3248,80000.0,103180.0,-23180.0,45.0,3,1,Appartements,Tunis,Autres villes
+881,110000.0,166233.0,-56233.0,95.0,2,1,Appartements,Ben arous,Radès
+3285,275000.0,274714.0,286.0,79.0,1,1,Appartements,Tunis,Carthage
+3175,300000.0,276359.0,23641.0,97.0,1,1,Appartements,Tunis,La Marsa
+3030,950000.0,883393.0,66607.0,450.0,4,4,Maisons et Villas,Tunis,L'aouina
+2692,1600000.0,378345.0,1221655.0,300.0,9,1,Maisons et Villas,Nabeul,Korba
+952,280000.0,146323.0,133677.0,100.0,4,2,Maisons et Villas,Ben arous,El Mourouj
+289,530000.0,516195.0,13805.0,222.0,4,2,Appartements,Ariana,Ennasr
+1105,430000.0,195120.0,234880.0,300.0,5,1,Maisons et Villas,Gabès,Autres villes
+2967,150000.0,177134.0,-27134.0,90.0,5,2,Maisons et Villas,Tunis,El Kabaria
+443,270000.0,284729.0,-14729.0,147.0,3,2,Appartements,Ariana,Ariana Ville
+2157,750000.0,935984.0,-185984.0,800.0,5,2,Maisons et Villas,Sousse,Sousse Jawhara
+705,142500.0,140208.0,2292.0,80.0,2,1,Appartements,Ben arous,Boumhel
+44,78000.0,160197.0,-82197.0,125.0,2,1,Maisons et Villas,Ariana,Autres villes
+2850,135000.0,213476.0,-78476.0,150.0,4,1,Maisons et Villas,Tunis,Ezzouhour
+3367,270000.0,248726.0,21274.0,130.0,2,1,Appartements,Tunis,L'aouina
+76,109000.0,115296.0,-6296.0,62.0,2,1,Appartements,Ariana,Chotrana
+442,350000.0,410662.0,-60662.0,170.0,3,2,Appartements,Ariana,Ennasr
+1146,170000.0,97650.0,72350.0,130.0,2,1,Maisons et Villas,Jendouba,Jendouba
+831,250000.0,629758.0,-379758.0,600.0,8,2,Maisons et Villas,Ben arous,El Mourouj
+2348,100000.0,130807.0,-30807.0,150.0,4,2,Maisons et Villas,Sfax,Autres villes
+2978,450000.0,376260.0,73740.0,155.0,3,3,Appartements,Tunis,Sidi Daoud
+1286,75000.0,154013.0,-79013.0,130.0,3,2,Maisons et Villas,La manouba,Oued Ellil
+1006,470000.0,602320.0,-132320.0,728.0,5,2,Maisons et Villas,Bizerte,Autres villes
+1459,120000.0,225419.0,-105419.0,310.0,2,1,Maisons et Villas,Mahdia,Ksour Essef
+3394,295000.0,194975.0,100025.0,61.0,1,1,Appartements,Tunis,La Marsa
+506,300000.0,409093.0,-109093.0,135.0,3,3,Appartements,Ariana,Ennasr
+942,148000.0,142673.0,5327.0,124.0,2,1,Maisons et Villas,Ben arous,Mohamedia
+1644,158000.0,171624.0,-13624.0,122.0,3,1,Appartements,Sousse,Sousse Riadh
+2958,100000.0,161864.0,-61864.0,85.0,2,1,Appartements,Tunis,Autres villes
+3215,1580000.0,966707.0,613293.0,686.0,5,3,Maisons et Villas,Tunis,Mutuelleville
+1874,300000.0,620906.0,-320906.0,350.0,4,2,Appartements,Sousse,Hammam Sousse
+1089,130000.0,158986.0,-28986.0,119.0,3,1,Appartements,Bizerte,Bizerte
+3345,230000.0,247785.0,-17785.0,140.0,6,2,Maisons et Villas,Tunis,Autres villes
+2634,550000.0,414581.0,135419.0,375.0,4,2,Maisons et Villas,Nabeul,Hammamet
+3262,220000.0,333529.0,-113529.0,120.0,2,1,Appartements,Tunis,La Marsa
+279,195000.0,161660.0,33340.0,70.0,1,1,Appartements,Ariana,La Soukra
+2226,1050000.0,965356.0,84644.0,383.0,8,4,Maisons et Villas,Sousse,Akouda
+1637,300000.0,340299.0,-40299.0,154.0,3,2,Appartements,Sousse,Sahloul
+1784,250000.0,278124.0,-28124.0,120.0,2,2,Appartements,Sousse,Sousse
+1263,180000.0,214592.0,-34592.0,258.0,3,1,Maisons et Villas,La manouba,Djedeida
+2147,170000.0,283775.0,-113775.0,104.0,2,1,Appartements,Sousse,Kantaoui
+3067,195000.0,168179.0,26821.0,77.0,2,1,Appartements,Tunis,Tunis
+1157,50000.0,75104.0,-25104.0,70.0,1,1,Appartements,Jendouba,Ain Draham
+240,310000.0,480546.0,-170546.0,350.0,5,1,Maisons et Villas,Ariana,Jardins D'el Menzah
+729,340000.0,262623.0,77377.0,200.0,2,2,Maisons et Villas,Ben arous,Boumhel
+1344,165000.0,130027.0,34973.0,100.0,4,2,Maisons et Villas,La manouba,Oued Ellil
+1891,100000.0,108336.0,-8336.0,30.0,1,1,Appartements,Sousse,Kantaoui
+1053,250000.0,253574.0,-3574.0,222.0,6,2,Maisons et Villas,Bizerte,Autres villes
+2408,139000.0,111633.0,27367.0,108.0,2,1,Appartements,Sfax,Sfax
+2083,160000.0,126871.0,33129.0,90.0,3,1,Appartements,Sousse,Sousse Médina
+1995,1200000.0,376433.0,823567.0,300.0,3,1,Maisons et Villas,Sousse,Sahloul
+1113,125000.0,246731.0,-121731.0,110.0,4,7,Maisons et Villas,Gabès,Autres villes
+152,900000.0,1060288.0,-160288.0,637.0,5,3,Maisons et Villas,Ariana,La Soukra
+3198,540000.0,352410.0,187590.0,178.0,3,2,Appartements,Tunis,Sidi Daoud
+1128,140000.0,95939.0,44061.0,96.0,2,1,Appartements,Gabès,Autres villes
+2354,350000.0,181070.0,168930.0,170.0,4,2,Appartements,Sfax,Autres villes
+2148,550000.0,449833.0,100167.0,310.0,4,2,Maisons et Villas,Sousse,Hammam Sousse
+256,95000.0,200430.0,-105430.0,157.0,3,1,Maisons et Villas,Ariana,Mnihla
+1465,225000.0,245271.0,-20271.0,220.0,3,1,Maisons et Villas,Mahdia,Mahdia
+1732,800000.0,799330.0,670.0,400.0,5,2,Maisons et Villas,Sousse,Kantaoui
+438,123000.0,133789.0,-10789.0,70.0,1,1,Appartements,Ariana,Ariana
+2941,180000.0,324061.0,-144061.0,270.0,4,1,Maisons et Villas,Tunis,Autres villes
+511,360000.0,311931.0,48069.0,129.0,2,2,Appartements,Ariana,La Soukra
+2622,155000.0,192151.0,-37151.0,140.0,3,2,Maisons et Villas,Nabeul,Hammamet
+2380,128000.0,84023.0,43977.0,80.0,2,1,Appartements,Sfax,Sfax Ville
+178,270000.0,251597.0,18403.0,117.0,3,1,Appartements,Ariana,La Soukra
+1747,210000.0,380818.0,-170818.0,230.0,4,2,Maisons et Villas,Sousse,Sousse
+3167,350000.0,181107.0,168893.0,120.0,5,1,Maisons et Villas,Tunis,Autres villes
+2022,205000.0,215428.0,-10428.0,128.0,2,1,Appartements,Sousse,Hergla
+1483,220000.0,199819.0,20181.0,200.0,3,2,Maisons et Villas,Médenine,Ben Gardane
+2413,285000.0,390941.0,-105941.0,360.0,3,2,Maisons et Villas,Nabeul,Hammamet
+1553,835000.0,547856.0,287144.0,458.0,4,2,Maisons et Villas,Monastir,Monastir
+554,130000.0,189036.0,-59036.0,80.0,3,1,Appartements,Ariana,La Soukra
+721,140000.0,189160.0,-49160.0,110.0,3,1,Appartements,Ben arous,Hammam Chott
+14,340000.0,326493.0,13507.0,157.0,3,1,Appartements,Ariana,Ennasr
+2254,65000.0,82776.0,-17776.0,110.0,2,1,Maisons et Villas,Zaghouan,Bir Mchergua
+173,135000.0,248100.0,-113100.0,225.0,3,1,Maisons et Villas,Ariana,Chotrana
+3200,690000.0,600576.0,89424.0,515.0,4,1,Maisons et Villas,Tunis,Le Bardo
+3210,250000.0,310036.0,-60036.0,134.0,3,2,Appartements,Tunis,L'aouina
+869,170000.0,157248.0,12752.0,100.0,3,1,Appartements,Ben arous,Ezzahra
+1725,480000.0,318376.0,161624.0,200.0,4,1,Maisons et Villas,Sousse,Akouda
+2784,365000.0,191682.0,173318.0,103.0,2,1,Appartements,Tunis,La Goulette
+325,220000.0,387209.0,-167209.0,450.0,4,1,Maisons et Villas,Ariana,Borj Louzir
+2798,295000.0,344229.0,-49229.0,154.0,3,2,Appartements,Tunis,L'aouina
+862,85000.0,123157.0,-38157.0,75.0,2,1,Appartements,Ben arous,Hammam Lif
+1429,125000.0,100180.0,24820.0,53.0,1,1,Appartements,Mahdia,Mahdia
+1509,90000.0,150593.0,-60593.0,120.0,2,1,Maisons et Villas,Médenine,Djerba - Midoun
+1736,420000.0,511678.0,-91678.0,300.0,4,2,Maisons et Villas,Sousse,Akouda
+331,210000.0,207001.0,2999.0,300.0,4,1,Maisons et Villas,Ariana,Raoued
+3014,550000.0,516356.0,33644.0,285.0,4,2,Appartements,Tunis,Manar
+63,470000.0,410748.0,59252.0,186.0,2,2,Appartements,Ariana,La Soukra
+266,430000.0,285994.0,144006.0,144.0,2,1,Appartements,Ariana,La Soukra
+2800,425000.0,180375.0,244625.0,95.0,2,1,Appartements,Tunis,La Goulette
+2900,180000.0,148561.0,31439.0,68.0,1,1,Appartements,Tunis,L'aouina
+157,130000.0,140617.0,-10617.0,98.0,3,1,Maisons et Villas,Ariana,Ariana Ville
+1940,380000.0,330387.0,49613.0,157.0,3,2,Appartements,Sousse,Hammam Sousse
+3388,2200000.0,866025.0,1333975.0,571.0,6,3,Maisons et Villas,Tunis,Manar
+811,105000.0,144426.0,-39426.0,94.0,3,1,Appartements,Ben arous,El Mourouj
+254,700000.0,885858.0,-185858.0,900.0,4,2,Maisons et Villas,Ariana,Autres villes
+2316,68000.0,95679.0,-27679.0,120.0,4,1,Maisons et Villas,Sfax,Sfax Ville
+2887,175000.0,148561.0,26439.0,68.0,1,1,Appartements,Tunis,L'aouina
+573,358000.0,341356.0,16644.0,138.0,2,2,Appartements,Ariana,Ennasr
+893,120000.0,113856.0,6144.0,92.0,2,1,Appartements,Ben arous,Fouchana
+124,220000.0,228749.0,-8749.0,107.0,2,1,Appartements,Ariana,La Soukra
+1283,110000.0,109906.0,94.0,110.0,2,1,Maisons et Villas,La manouba,Borj El Amri
+263,140000.0,247280.0,-107280.0,200.0,4,1,Maisons et Villas,Ariana,Mnihla
+1746,270000.0,214957.0,55043.0,94.0,2,1,Appartements,Sousse,Akouda
+2683,350000.0,225607.0,124393.0,144.0,2,1,Appartements,Nabeul,Mrezga
+2129,200000.0,210800.0,-10800.0,104.0,2,1,Appartements,Sousse,Sousse
+1350,130000.0,201221.0,-71221.0,180.0,3,1,Appartements,La manouba,Autres villes
+2159,110000.0,125022.0,-15022.0,120.0,3,1,Maisons et Villas,Sousse,Zaouit-Ksibat Thrayett
+410,400000.0,172554.0,227446.0,100.0,2,1,Maisons et Villas,Ariana,La Soukra
+2862,585000.0,601197.0,-16197.0,202.0,3,2,Appartements,Tunis,La Marsa
+2600,730000.0,368919.0,361081.0,340.0,4,1,Maisons et Villas,Nabeul,Nabeul
+387,529000.0,510544.0,18456.0,191.0,3,3,Appartements,Ariana,La Soukra
+88,210000.0,255893.0,-45893.0,125.0,3,2,Appartements,Ariana,Ghazela
+1018,215000.0,163519.0,51481.0,100.0,2,1,Appartements,Bizerte,Bizerte Nord
+599,145000.0,200818.0,-55818.0,94.0,2,2,Appartements,Ariana,Ghazela
+1414,200000.0,164179.0,35821.0,150.0,5,2,Maisons et Villas,Mahdia,Autres villes
+1898,165000.0,153035.0,11965.0,77.0,1,1,Appartements,Sousse,Sousse Jawhara
+1334,120000.0,105210.0,14790.0,100.0,3,1,Maisons et Villas,La manouba,Mornaguia
+1766,450000.0,319454.0,130546.0,139.0,3,2,Appartements,Sousse,Sousse
+1616,150000.0,143177.0,6823.0,100.0,3,1,Maisons et Villas,Monastir,Monastir
+2988,230000.0,211820.0,18180.0,105.0,2,1,Appartements,Tunis,L'aouina
+2696,350000.0,251267.0,98733.0,200.0,3,2,Maisons et Villas,Nabeul,Hammamet
+120,440000.0,316723.0,123277.0,175.0,3,2,Appartements,Ariana,Autres villes
+2892,200000.0,188070.0,11930.0,105.0,3,2,Maisons et Villas,Tunis,El Omrane supérieur
+478,350000.0,338065.0,11935.0,250.0,4,2,Maisons et Villas,Ariana,Autres villes
+2932,170000.0,145263.0,24737.0,66.0,1,1,Appartements,Tunis,L'aouina
+2384,61000.0,59093.0,1907.0,52.0,1,1,Appartements,Sfax,Route Tunis
+1684,250000.0,223017.0,26983.0,110.0,3,1,Appartements,Sousse,Sahloul
+596,1100000.0,1148052.0,-48052.0,650.0,5,5,Maisons et Villas,Ariana,Chotrana
+962,148000.0,187278.0,-39278.0,108.0,2,2,Appartements,Ben arous,Autres villes
+976,300000.0,357731.0,-57731.0,280.0,4,2,Maisons et Villas,Ben arous,Boumhel
+544,143000.0,190552.0,-47552.0,114.0,1,1,Appartements,Ariana,Ghazela
+274,280000.0,395106.0,-115106.0,400.0,3,1,Maisons et Villas,Ariana,Autres villes
+109,95000.0,191747.0,-96747.0,130.0,4,1,Appartements,Ariana,Borj Louzir
+1064,550000.0,426328.0,123672.0,555.0,6,1,Maisons et Villas,Bizerte,Autres villes
+997,270000.0,180660.0,89340.0,110.0,3,1,Appartements,Bizerte,Bizerte Nord
+214,400000.0,662703.0,-262703.0,500.0,8,2,Maisons et Villas,Ariana,Ghazela
+1370,160000.0,104169.0,55831.0,75.0,3,1,Appartements,La manouba,Autres villes
+3133,750000.0,560158.0,189842.0,250.0,3,2,Maisons et Villas,Tunis,La Marsa
+1161,415000.0,437201.0,-22201.0,320.0,8,5,Maisons et Villas,Jendouba,Autres villes
+594,210000.0,176761.0,33239.0,187.0,5,2,Maisons et Villas,Ariana,Raoued
+3336,194037.0,134547.0,59490.0,69.0,1,1,Appartements,Tunis,Autres villes
+368,370000.0,337575.0,32425.0,131.0,3,2,Appartements,Ariana,Ennasr
+1727,245000.0,353618.0,-108618.0,135.0,4,2,Appartements,Sousse,Akouda
+3271,630000.0,823414.0,-193414.0,236.0,4,3,Appartements,Tunis,La Marsa
+802,150000.0,320360.0,-170360.0,250.0,6,2,Maisons et Villas,Ben arous,Mégrine
+2868,407000.0,450852.0,-43852.0,143.0,2,2,Appartements,Tunis,La Marsa
+2194,400000.0,259935.0,140065.0,180.0,3,1,Maisons et Villas,Sousse,Sousse
+461,300000.0,431635.0,-131635.0,175.0,4,2,Appartements,Ariana,Ennasr
+1330,240000.0,366248.0,-126248.0,506.0,4,1,Maisons et Villas,La manouba,Tebourba
+1752,350000.0,376543.0,-26543.0,254.0,3,2,Maisons et Villas,Sousse,Hammam Sousse
+818,120000.0,159610.0,-39610.0,90.0,2,1,Appartements,Ben arous,Radès
+2687,225000.0,132754.0,92246.0,85.0,1,1,Appartements,Nabeul,Hammamet
+45,1100000.0,863297.0,236703.0,370.0,4,3,Appartements,Ariana,La Soukra
+985,160000.0,222986.0,-62986.0,127.0,3,2,Appartements,Ben arous,Ezzahra
+2583,295000.0,331436.0,-36436.0,300.0,2,2,Maisons et Villas,Nabeul,Hammamet
+3368,323000.0,280560.0,42440.0,147.0,3,1,Appartements,Tunis,L'aouina
+218,750000.0,571152.0,178848.0,468.0,4,2,Maisons et Villas,Ariana,Ariana
+1600,1150000.0,881372.0,268628.0,800.0,6,2,Maisons et Villas,Monastir,Monastir
+2732,650000.0,738353.0,-88353.0,415.0,6,4,Maisons et Villas,Nabeul,Mrezga
+1927,175000.0,267247.0,-92247.0,150.0,3,1,Appartements,Sousse,Sousse Jawhara
+1882,420000.0,478954.0,-58954.0,200.0,4,3,Appartements,Sousse,Sousse Jawhara
+564,120000.0,144112.0,-24112.0,103.0,2,1,Maisons et Villas,Ariana,Ghazela
+3249,130000.0,108237.0,21763.0,50.0,1,1,Appartements,Tunis,Manar
+332,98000.0,119881.0,-21881.0,75.0,2,1,Appartements,Ariana,Borj Louzir
+251,380000.0,451884.0,-71884.0,186.0,4,2,Appartements,Ariana,Ennasr
+354,70000.0,298866.0,-228866.0,200.0,3,1,Maisons et Villas,Ariana,La Soukra
+1613,650000.0,523325.0,126675.0,400.0,6,2,Maisons et Villas,Monastir,Monastir
+2971,180000.0,166510.0,13490.0,120.0,2,1,Maisons et Villas,Tunis,Autres villes
+691,470000.0,419423.0,50577.0,400.0,3,2,Maisons et Villas,Ben arous,Mégrine
+2374,245000.0,128507.0,116493.0,135.0,4,1,Appartements,Sfax,Autres villes
+3296,55000.0,111312.0,-56312.0,50.0,2,1,Appartements,Tunis,Centre Ville - Lafayette
+3205,198000.0,191777.0,6223.0,92.0,2,1,Appartements,Tunis,L'aouina
+612,270000.0,338065.0,-68065.0,250.0,4,2,Maisons et Villas,Ariana,Autres villes
+2069,200000.0,188854.0,11146.0,95.0,1,1,Appartements,Sousse,Sahloul
+2672,490000.0,316027.0,173973.0,250.0,3,1,Appartements,Nabeul,Hammamet
+1052,200000.0,222682.0,-22682.0,205.0,2,1,Maisons et Villas,Bizerte,Bizerte Nord
+1703,300000.0,191567.0,108433.0,100.0,2,1,Appartements,Sousse,Sousse Jawhara
+1385,80000.0,65691.0,14309.0,120.0,3,1,Maisons et Villas,Le kef,Es-Sers
+1659,750000.0,578893.0,171107.0,570.0,3,1,Maisons et Villas,Sousse,Sousse Jawhara
+408,350000.0,437801.0,-87801.0,150.0,4,3,Appartements,Ariana,La Soukra
+2462,85000.0,104435.0,-19435.0,84.0,1,1,Maisons et Villas,Nabeul,Hammamet
+1718,145000.0,239151.0,-94151.0,100.0,2,2,Appartements,Sousse,Sahloul
+2760,120000.0,117175.0,2825.0,72.0,1,1,Appartements,Nabeul,Hammamet
+678,345000.0,262695.0,82305.0,226.0,3,2,Maisons et Villas,Ben arous,El Mourouj
+1315,220000.0,214134.0,5866.0,170.0,4,1,Maisons et Villas,La manouba,La manouba
+2177,300000.0,231293.0,68707.0,200.0,3,1,Appartements,Sousse,Kalaâ Sghira
+0,170000.0,227172.0,-57172.0,113.0,2,2,Appartements,Ariana,Ariana Ville
+3195,95000.0,159935.0,-64935.0,78.0,3,1,Appartements,Tunis,El Kabaria
+2667,95000.0,130647.0,-35647.0,109.0,2,1,Maisons et Villas,Nabeul,Hammamet
+3275,1900000.0,1480424.0,419576.0,700.0,4,3,Maisons et Villas,Tunis,La Marsa
+3356,285000.0,304418.0,-19418.0,102.0,2,1,Appartements,Tunis,Le Kram
+1860,710000.0,607862.0,102138.0,557.0,3,1,Maisons et Villas,Sousse,Sousse
+1025,110000.0,173397.0,-63397.0,138.0,3,1,Appartements,Bizerte,Autres villes
+463,1250000.0,627240.0,622760.0,490.0,4,1,Maisons et Villas,Ariana,Ennasr
+423,230000.0,232567.0,-2567.0,100.0,3,1,Appartements,Ariana,Ennasr
+3179,155000.0,165333.0,-10333.0,67.0,1,1,Appartements,Tunis,Menzah
+495,390000.0,608356.0,-218356.0,500.0,3,2,Appartements,Ariana,Borj Louzir
+2411,285000.0,382746.0,-97746.0,350.0,3,2,Maisons et Villas,Nabeul,Hammamet
+1849,180000.0,299590.0,-119590.0,130.0,3,2,Appartements,Sousse,Sahloul
+211,800000.0,837049.0,-37049.0,400.0,3,4,Maisons et Villas,Ariana,La Soukra
+1288,105000.0,79589.0,25411.0,74.0,2,1,Maisons et Villas,La manouba,Autres villes
+1226,240000.0,176015.0,63985.0,100.0,3,1,Appartements,La manouba,La manouba
+346,280000.0,239173.0,40827.0,100.0,4,1,Appartements,Ariana,Ennasr
+270,290000.0,235203.0,54797.0,140.0,3,1,Appartements,Ariana,Ghazela
+1840,230000.0,389450.0,-159450.0,263.0,6,2,Maisons et Villas,Sousse,Hergla
+2431,558000.0,776112.0,-218112.0,930.0,2,2,Maisons et Villas,Nabeul,Hammamet
+1336,188000.0,210231.0,-22231.0,112.0,4,2,Appartements,La manouba,Denden
+3012,65000.0,127670.0,-62670.0,60.0,2,1,Appartements,Tunis,Ezzouhour
+838,98000.0,158170.0,-60170.0,90.0,2,1,Appartements,Ben arous,Hammam Chott
+149,320000.0,315483.0,4517.0,150.0,3,1,Appartements,Ariana,Ennasr
+602,120000.0,147886.0,-27886.0,80.0,2,1,Appartements,Ariana,Ariana Ville
+175,120000.0,120620.0,-620.0,45.0,1,1,Appartements,Ariana,Ennasr
+278,270000.0,261055.0,8945.0,440.0,2,1,Maisons et Villas,Ariana,Raoued
+1338,90000.0,218988.0,-128988.0,200.0,4,2,Maisons et Villas,La manouba,Oued Ellil
+2262,114000.0,57655.0,56345.0,52.0,1,1,Appartements,Sfax,Autres villes
+610,150000.0,189189.0,-39189.0,103.0,3,1,Appartements,Ariana,Ariana
+1029,185000.0,185792.0,-792.0,110.0,4,1,Appartements,Bizerte,Bizerte Nord
+3217,147000.0,191108.0,-44108.0,85.0,4,1,Appartements,Tunis,L'aouina
+2118,290000.0,173648.0,116352.0,136.0,4,1,Appartements,Sousse,Autres villes
+2167,1100000.0,468777.0,631223.0,250.0,3,2,Appartements,Sousse,Hammam Sousse
+33,210000.0,230525.0,-20525.0,130.0,6,2,Maisons et Villas,Ariana,Ariana
+179,180000.0,247339.0,-67339.0,200.0,3,1,Maisons et Villas,Ariana,Ariana
+3064,650000.0,986253.0,-336253.0,300.0,4,3,Appartements,Tunis,La Marsa
+416,200000.0,161584.0,38416.0,90.0,2,1,Appartements,Ariana,Ariana Ville
+3079,260000.0,342547.0,-82547.0,153.0,3,2,Appartements,Tunis,L'aouina
+1964,235000.0,230202.0,4798.0,156.0,3,1,Maisons et Villas,Sousse,Sahloul
+247,68000.0,88373.0,-20373.0,50.0,2,1,Appartements,Ariana,Borj Louzir
+1454,250000.0,156734.0,93266.0,140.0,3,1,Appartements,Mahdia,Autres villes
+2215,98000.0,135845.0,-37845.0,65.0,1,1,Appartements,Sousse,Hammam Sousse
+1151,90000.0,114154.0,-24154.0,160.0,2,1,Maisons et Villas,Jendouba,Tabarka
+2329,550000.0,425425.0,124575.0,460.0,7,3,Maisons et Villas,Sfax,Sfax
+1675,280000.0,203767.0,76233.0,140.0,2,2,Appartements,Sousse,Sousse Médina
+1295,130000.0,354755.0,-224755.0,400.0,4,2,Maisons et Villas,La manouba,Autres villes
+1765,222000.0,227357.0,-5357.0,115.0,2,1,Appartements,Sousse,Sousse
+1873,165000.0,172564.0,-7564.0,90.0,3,2,Maisons et Villas,Sousse,Hammam Sousse
+859,540000.0,487380.0,52620.0,400.0,4,2,Maisons et Villas,Ben arous,Radès
+2855,250000.0,193992.0,56008.0,90.0,3,1,Appartements,Tunis,L'aouina
+1979,320000.0,287375.0,32625.0,123.0,3,2,Appartements,Sousse,Sahloul
+1720,900000.0,967679.0,-67679.0,700.0,4,2,Maisons et Villas,Sousse,Akouda
+430,335000.0,456083.0,-121083.0,156.0,3,3,Appartements,Ariana,Ennasr
+449,350000.0,309920.0,40080.0,200.0,5,2,Maisons et Villas,Ariana,Ariana
+3328,525000.0,611738.0,-86738.0,165.0,3,3,Appartements,Tunis,La Marsa
+1133,140000.0,109456.0,30544.0,130.0,3,1,Appartements,Gafsa,Autres villes
+1626,80000.0,153214.0,-73214.0,210.0,4,1,Maisons et Villas,Sidi bouzid,Bir El Hafey
+3151,350000.0,248306.0,101694.0,140.0,3,1,Appartements,Tunis,Manar
+1606,60000.0,101442.0,-41442.0,100.0,3,1,Maisons et Villas,Monastir,Sayada-Lamta-Bou Hajar
+1116,75000.0,80480.0,-5480.0,100.0,2,1,Maisons et Villas,Gabès,Gabès
+433,225000.0,230525.0,-5525.0,130.0,6,2,Maisons et Villas,Ariana,Ariana
+3081,200000.0,173083.0,26917.0,80.0,2,1,Appartements,Tunis,Tunis
+371,200000.0,166174.0,33826.0,90.0,3,1,Appartements,Ariana,Mnihla
+2802,70000.0,175511.0,-105511.0,120.0,3,1,Maisons et Villas,Tunis,Djebel Jelloud
+2037,1118700.0,1553044.0,-434344.0,678.0,7,5,Maisons et Villas,Sousse,Sousse
+538,120000.0,143965.0,-23965.0,60.0,1,1,Appartements,Ariana,La Soukra
+188,180000.0,216240.0,-36240.0,330.0,3,1,Maisons et Villas,Ariana,Raoued
+1709,545000.0,325978.0,219022.0,341.0,4,2,Maisons et Villas,Sousse,Autres villes
+1468,1900000.0,301917.0,1598083.0,350.0,4,2,Maisons et Villas,Mahdia,Autres villes
+903,105000.0,120252.0,-15252.0,70.0,3,1,Appartements,Ben arous,Ben arous
+2515,430000.0,195927.0,234073.0,180.0,3,1,Maisons et Villas,Nabeul,Hammamet
+1775,222000.0,159630.0,62370.0,115.0,2,1,Appartements,Sousse,Sousse Riadh
+1951,115000.0,146513.0,-31513.0,105.0,4,1,Appartements,Sousse,Sousse Médina
+3221,900000.0,1147349.0,-247349.0,1000.0,4,2,Maisons et Villas,Tunis,L'aouina
+1373,200000.0,135587.0,64413.0,325.0,3,1,Maisons et Villas,Le kef,Autres villes
+810,330000.0,246362.0,83638.0,247.0,3,1,Maisons et Villas,Ben arous,Mohamedia
+2371,200000.0,272590.0,-72590.0,400.0,3,2,Maisons et Villas,Sfax,Mahrès
+2113,175000.0,231522.0,-56522.0,120.0,2,1,Appartements,Sousse,Sahloul
+324,210000.0,181782.0,28218.0,187.0,6,2,Maisons et Villas,Ariana,Raoued
+2991,147000.0,164709.0,-17709.0,78.0,1,1,Appartements,Tunis,L'aouina
+798,130000.0,123958.0,6042.0,130.0,4,1,Maisons et Villas,Ben arous,Fouchana
+246,185000.0,166682.0,18318.0,112.0,3,1,Appartements,Ariana,Borj Louzir
+58,330000.0,269071.0,60929.0,126.0,2,1,Appartements,Ariana,Ennasr
+2005,155000.0,141965.0,13035.0,65.0,1,1,Appartements,Sousse,Sahloul
+1961,215000.0,141586.0,73414.0,56.0,1,1,Appartements,Sousse,Akouda
+1340,240000.0,221261.0,18739.0,220.0,2,1,Maisons et Villas,La manouba,Denden
+411,1200000.0,1136347.0,63653.0,800.0,10,3,Maisons et Villas,Ariana,Autres villes
+1289,140000.0,298424.0,-158424.0,400.0,3,1,Maisons et Villas,La manouba,Mornaguia
+2256,240000.0,133905.0,106095.0,200.0,4,1,Maisons et Villas,Zaghouan,Autres villes
+3110,726400.0,674979.0,51421.0,227.0,4,2,Appartements,Tunis,La Marsa
+712,170000.0,200380.0,-30380.0,180.0,5,1,Maisons et Villas,Ben arous,Autres villes
+3196,90000.0,181295.0,-91295.0,100.0,3,2,Maisons et Villas,Tunis,El Ouardia
+2140,230000.0,199287.0,30713.0,85.0,2,1,Appartements,Sousse,Akouda
+2719,180000.0,244327.0,-64327.0,200.0,2,2,Maisons et Villas,Nabeul,Hammamet
+657,135000.0,145273.0,-10273.0,93.0,3,1,Appartements,Ben arous,Autres villes
+2468,45000.0,119067.0,-74067.0,100.0,1,1,Maisons et Villas,Nabeul,Hammamet
+790,250000.0,614233.0,-364233.0,860.0,3,1,Maisons et Villas,Ben arous,Autres villes
+2533,250000.0,340850.0,-90850.0,300.0,3,2,Maisons et Villas,Nabeul,Hammamet
+485,230000.0,194661.0,35339.0,120.0,4,2,Maisons et Villas,Ariana,Autres villes
+1877,525000.0,217858.0,307142.0,250.0,4,1,Maisons et Villas,Sousse,Autres villes
+2748,230000.0,130440.0,99560.0,80.0,2,1,Appartements,Nabeul,Hammamet
+1960,135000.0,120115.0,14885.0,45.0,1,1,Appartements,Sousse,Akouda
+3096,835000.0,792528.0,42472.0,300.0,3,1,Appartements,Tunis,Carthage
+2260,90000.0,128172.0,-38172.0,170.0,3,1,Maisons et Villas,Sfax,Sfax
+2876,169500.0,171021.0,-1521.0,82.0,1,1,Appartements,Tunis,L'aouina
+2677,100000.0,136020.0,-36020.0,115.0,2,1,Maisons et Villas,Nabeul,Hammamet
+2465,130000.0,174366.0,-44366.0,160.0,2,1,Maisons et Villas,Nabeul,Hammamet
+1783,519000.0,301659.0,217341.0,400.0,3,1,Maisons et Villas,Sousse,Autres villes
+2019,255000.0,189125.0,65875.0,215.0,3,1,Maisons et Villas,Sousse,Autres villes
+842,120000.0,127841.0,-7841.0,67.0,2,1,Appartements,Ben arous,Radès
+1667,255000.0,260893.0,-5893.0,93.0,2,1,Appartements,Sousse,Kantaoui
+3120,650000.0,645697.0,4303.0,214.0,4,2,Appartements,Tunis,La Marsa
+1702,1300000.0,612259.0,687741.0,450.0,5,2,Maisons et Villas,Sousse,Hammam Sousse
+296,120000.0,144288.0,-24288.0,80.0,2,1,Appartements,Ariana,Autres villes
+809,260000.0,309352.0,-49352.0,156.0,7,3,Maisons et Villas,Ben arous,Radès
+507,220000.0,248156.0,-28156.0,120.0,3,2,Appartements,Ariana,Ghazela
+2328,350000.0,550322.0,-200322.0,580.0,6,4,Maisons et Villas,Sfax,Sakiet Eddaïer
+2620,880000.0,2014575.0,-1134575.0,1200.0,5,6,Maisons et Villas,Nabeul,Hammamet
+3087,230000.0,170613.0,59387.0,85.0,3,1,Appartements,Tunis,Centre Ville - Lafayette
+1565,210000.0,136000.0,74000.0,74.0,1,1,Appartements,Monastir,Monastir
+3140,850000.0,430411.0,419589.0,250.0,2,2,Maisons et Villas,Tunis,Menzah
+605,410000.0,442910.0,-32910.0,250.0,5,2,Maisons et Villas,Ariana,La Soukra
+3282,295000.0,310036.0,-15036.0,134.0,3,2,Appartements,Tunis,L'aouina
+2724,200000.0,184241.0,15759.0,110.0,2,1,Appartements,Nabeul,Kélibia
+3209,250000.0,294242.0,-44242.0,125.0,3,2,Appartements,Tunis,L'aouina
+1255,105000.0,138557.0,-33557.0,75.0,1,1,Appartements,La manouba,Manouba Ville
+2002,400000.0,233660.0,166340.0,220.0,3,2,Maisons et Villas,Sousse,Sousse Médina
+1027,115000.0,168649.0,-53649.0,175.0,3,1,Maisons et Villas,Bizerte,Menzel Bourguiba
+1110,195000.0,224082.0,-29082.0,240.0,9,2,Maisons et Villas,Gabès,El Hamma
+1080,170000.0,244522.0,-74522.0,172.0,4,2,Maisons et Villas,Bizerte,Bizerte Nord
+25,225000.0,360419.0,-135419.0,151.0,3,2,Appartements,Ariana,Jardins D'el Menzah
+1404,98000.0,127001.0,-29001.0,70.0,2,1,Appartements,Mahdia,Mahdia
+3037,360000.0,232292.0,127708.0,180.0,3,1,Maisons et Villas,Tunis,Autres villes
+1592,600000.0,336399.0,263601.0,300.0,4,1,Maisons et Villas,Monastir,Monastir
+937,735000.0,618764.0,116236.0,497.0,5,3,Maisons et Villas,Ben arous,Ben arous
+2015,65000.0,132779.0,-67779.0,130.0,3,1,Maisons et Villas,Sousse,Kalaâ Kebira
+1650,155000.0,189276.0,-34276.0,63.0,1,1,Appartements,Sousse,Kantaoui
+67,285000.0,331180.0,-46180.0,130.0,4,2,Appartements,Ariana,Jardins D'el Menzah
+2607,250000.0,644612.0,-394612.0,700.0,3,2,Maisons et Villas,Nabeul,Hammamet
+2401,120000.0,103593.0,16407.0,110.0,4,2,Maisons et Villas,Sfax,Autres villes
+1538,240000.0,180657.0,59343.0,104.0,2,1,Appartements,Monastir,Monastir
+1425,122000.0,214034.0,-92034.0,135.0,3,1,Appartements,Mahdia,Mahdia
+929,150000.0,212863.0,-62863.0,150.0,6,2,Maisons et Villas,Ben arous,Autres villes
+31,88000.0,162928.0,-74928.0,244.0,1,1,Maisons et Villas,Ariana,Raoued
+905,210000.0,213679.0,-3679.0,120.0,3,2,Appartements,Ben arous,Ezzahra
+2471,65000.0,122449.0,-57449.0,100.0,2,1,Maisons et Villas,Nabeul,Hammamet
+1867,260000.0,292930.0,-32930.0,211.0,3,1,Maisons et Villas,Sousse,Sousse
+3228,1500000.0,560158.0,939842.0,250.0,3,2,Maisons et Villas,Tunis,La Marsa
+343,350000.0,339179.0,10821.0,153.0,3,3,Appartements,Ariana,Autres villes
+1397,250000.0,179706.0,70294.0,107.0,3,1,Appartements,Mahdia,Mahdia
+3403,1950000.0,1090997.0,859003.0,760.0,3,1,Maisons et Villas,Tunis,La Marsa
+2795,245000.0,258111.0,-13111.0,109.0,2,2,Appartements,Tunis,L'aouina
+3392,187000.0,232292.0,-45292.0,180.0,3,1,Maisons et Villas,Tunis,Autres villes
+776,150000.0,150599.0,-599.0,98.0,2,1,Appartements,Ben arous,Mornag
+1261,80000.0,144051.0,-64051.0,130.0,2,2,Maisons et Villas,La manouba,Autres villes
+2440,110000.0,60660.0,49340.0,30.0,1,1,Appartements,Nabeul,Hammamet
+2279,180000.0,124331.0,55669.0,170.0,4,1,Maisons et Villas,Sfax,Route Mehdia
+2202,196000.0,212323.0,-16323.0,105.0,2,1,Appartements,Sousse,Sousse
+2285,260000.0,187071.0,72929.0,165.0,3,2,Appartements,Sfax,Sfax
+2457,90000.0,122449.0,-32449.0,100.0,2,1,Maisons et Villas,Nabeul,Hammamet
+2447,520000.0,298964.0,221036.0,252.0,3,2,Maisons et Villas,Nabeul,Hammamet
+1894,170000.0,362265.0,-192265.0,532.0,1,1,Maisons et Villas,Sousse,Kalaâ Sghira
+528,420000.0,460556.0,-40556.0,198.0,3,2,Appartements,Ariana,Ennasr
+176,275000.0,287392.0,-12392.0,140.0,3,1,Appartements,Ariana,Jardins D'el Menzah
+422,300000.0,209458.0,90542.0,120.0,3,1,Appartements,Ariana,Ghazela
+949,150000.0,116716.0,33284.0,120.0,4,1,Maisons et Villas,Ben arous,Fouchana
+2562,250000.0,288969.0,-38969.0,250.0,2,2,Maisons et Villas,Nabeul,Hammamet
+3362,230000.0,322925.0,-92925.0,200.0,5,2,Maisons et Villas,Tunis,El Ouardia
+3323,1600000.0,867584.0,732416.0,400.0,6,2,Maisons et Villas,Tunis,La Marsa
+676,150000.0,188831.0,-38831.0,150.0,4,1,Maisons et Villas,Ben arous,Boumhel
+1889,500000.0,265281.0,234719.0,130.0,3,2,Maisons et Villas,Sousse,Akouda
+288,290000.0,208766.0,81234.0,165.0,4,1,Maisons et Villas,Ariana,Autres villes
+2548,450000.0,235761.0,214239.0,200.0,3,1,Maisons et Villas,Nabeul,Hammamet Centre
+1754,200000.0,146496.0,53504.0,70.0,2,1,Appartements,Sousse,Sousse Jawhara
+177,155000.0,149754.0,5246.0,60.0,1,1,Appartements,Ariana,Ennasr
+1745,860000.0,795759.0,64241.0,480.0,5,3,Maisons et Villas,Sousse,Sahloul
+2073,127000.0,186480.0,-59480.0,90.0,2,1,Appartements,Sousse,Sahloul
+1271,80000.0,204590.0,-124590.0,160.0,4,1,Maisons et Villas,La manouba,La manouba
+1411,700000.0,774317.0,-74317.0,600.0,5,3,Maisons et Villas,Mahdia,Mahdia
+370,150000.0,92036.0,57964.0,110.0,2,1,Maisons et Villas,Ariana,Raoued
+1665,520000.0,371674.0,148326.0,170.0,3,2,Appartements,Sousse,Sousse
+598,190000.0,226052.0,-36052.0,106.0,3,2,Appartements,Ariana,Ghazela
+2251,120000.0,93466.0,26534.0,120.0,4,1,Maisons et Villas,Zaghouan,Ez-Zeriba
+665,385000.0,396579.0,-11579.0,210.0,4,3,Appartements,Ben arous,Ezzahra
+1837,160000.0,320664.0,-160664.0,247.0,2,1,Maisons et Villas,Sousse,Sousse
+2674,191200.0,131615.0,59585.0,73.0,1,1,Appartements,Nabeul,Mrezga
+1992,600000.0,569430.0,30570.0,400.0,4,2,Maisons et Villas,Sousse,Sahloul
+1456,630000.0,674945.0,-44945.0,650.0,4,2,Maisons et Villas,Mahdia,Mahdia
+2436,165000.0,114719.0,50281.0,70.0,1,1,Appartements,Nabeul,Hammamet
+141,109000.0,106627.0,2373.0,58.0,1,1,Appartements,Ariana,Chotrana
+2645,185000.0,259824.0,-74824.0,200.0,2,1,Appartements,Nabeul,Hammamet
+2164,175000.0,190660.0,-15660.0,91.0,2,1,Appartements,Sousse,Sousse
+1697,75000.0,112247.0,-37247.0,72.0,2,1,Appartements,Sousse,Sousse Riadh
+471,290000.0,251052.0,38948.0,200.0,4,1,Maisons et Villas,Ariana,Ghazela
+940,99000.0,111990.0,-12990.0,90.0,2,1,Appartements,Ben arous,Fouchana
+2271,350000.0,261633.0,88367.0,350.0,6,2,Maisons et Villas,Sfax,Autres villes
+1234,95000.0,109349.0,-14349.0,80.0,3,1,Appartements,La manouba,Autres villes
+755,190000.0,150444.0,39556.0,130.0,4,1,Maisons et Villas,Ben arous,El Mourouj
+1047,85000.0,107657.0,-22657.0,100.0,2,1,Maisons et Villas,Bizerte,Mateur
+195,90000.0,145896.0,-55896.0,80.0,2,1,Maisons et Villas,Ariana,La Soukra
+532,259000.0,316879.0,-57879.0,125.0,2,2,Appartements,Ariana,Ennasr
+1918,950000.0,549623.0,400377.0,532.0,3,1,Maisons et Villas,Sousse,Sousse Jawhara
+3074,250000.0,208950.0,41050.0,115.0,3,1,Appartements,Tunis,Autres villes
+3036,1200000.0,867093.0,332907.0,550.0,4,3,Maisons et Villas,Tunis,L'aouina
+2624,130000.0,117977.0,12023.0,70.0,2,1,Appartements,Nabeul,Hammamet
+2501,80000.0,300075.0,-220075.0,220.0,3,2,Maisons et Villas,Nabeul,El Haouaria
+555,330000.0,363196.0,-33196.0,175.0,3,3,Appartements,Ariana,Chotrana
+1952,145000.0,97924.0,47076.0,71.0,1,1,Appartements,Sousse,Autres villes
+2582,215000.0,147575.0,67425.0,85.0,1,1,Appartements,Nabeul,Mrezga
+1835,350000.0,450867.0,-100867.0,240.0,3,2,Appartements,Sousse,Sousse Jawhara
+889,120000.0,117659.0,2341.0,68.0,3,1,Appartements,Ben arous,Hammam Lif
+679,165000.0,178149.0,-13149.0,110.0,2,1,Appartements,Ben arous,Boumhel
+631,1150000.0,883545.0,266455.0,650.0,4,2,Maisons et Villas,Ariana,La Soukra
+1474,115000.0,121694.0,-6694.0,100.0,3,1,Appartements,Mahdia,Autres villes
+654,325000.0,291732.0,33268.0,279.0,8,2,Maisons et Villas,Ben arous,Fouchana
+162,130000.0,123286.0,6714.0,75.0,3,1,Appartements,Ariana,Borj Louzir
+2626,600000.0,203507.0,396493.0,160.0,3,1,Maisons et Villas,Nabeul,Nabeul
+1421,240000.0,171045.0,68955.0,104.0,2,1,Appartements,Mahdia,Mahdia
+864,330000.0,198158.0,131842.0,166.0,3,1,Maisons et Villas,Ben arous,Boumhel
+3129,1000000.0,1117705.0,-117705.0,500.0,3,3,Maisons et Villas,Tunis,La Marsa
+945,153000.0,154078.0,-1078.0,103.0,2,1,Appartements,Ben arous,Medina Jedida
+547,150000.0,117592.0,32408.0,60.0,1,1,Appartements,Ariana,Ghazela
+2813,390000.0,439494.0,-49494.0,340.0,4,1,Maisons et Villas,Tunis,Le Bardo
+1681,220000.0,206588.0,13412.0,234.0,3,1,Maisons et Villas,Sousse,Zaouit-Ksibat Thrayett
+568,175000.0,251052.0,-76052.0,200.0,4,1,Maisons et Villas,Ariana,Ghazela
+718,165000.0,208278.0,-43278.0,140.0,4,1,Appartements,Ben arous,Ezzahra
+3299,170000.0,143847.0,26153.0,70.0,3,1,Appartements,Tunis,Autres villes
+2216,450000.0,204884.0,245116.0,70.0,1,1,Appartements,Sousse,Kantaoui
+611,105000.0,335522.0,-230522.0,300.0,3,1,Maisons et Villas,Ariana,Ariana
+2992,250000.0,320419.0,-70419.0,140.0,3,2,Appartements,Tunis,L'aouina
+3125,200000.0,214596.0,-14596.0,162.0,3,1,Maisons et Villas,Tunis,Autres villes
+1525,100000.0,262478.0,-162478.0,354.0,3,1,Maisons et Villas,Monastir,Jemmal
+1728,85000.0,187640.0,-102640.0,60.0,2,1,Appartements,Sousse,Kantaoui
+1067,80000.0,142594.0,-62594.0,140.0,3,1,Maisons et Villas,Bizerte,Menzel Bourguiba
+680,180000.0,157938.0,22062.0,102.0,4,1,Appartements,Ben arous,El Mourouj
+581,290000.0,212612.0,77388.0,130.0,5,2,Maisons et Villas,Ariana,Autres villes
+2552,400000.0,204058.0,195942.0,190.0,3,1,Maisons et Villas,Nabeul,Hammamet
+1723,360000.0,426576.0,-66576.0,166.0,3,3,Appartements,Sousse,Sahloul
+73,115000.0,145513.0,-30513.0,110.0,2,1,Maisons et Villas,Ariana,Autres villes
+48,350000.0,315483.0,34517.0,150.0,3,1,Appartements,Ariana,Ennasr
+3166,75000.0,147435.0,-72435.0,70.0,3,1,Appartements,Tunis,Sidi Hassine
+3260,140000.0,148796.0,-8796.0,100.0,2,1,Maisons et Villas,Tunis,El Omrane supérieur
+2867,581000.0,292600.0,288400.0,139.0,3,2,Appartements,Tunis,La Goulette
+3041,380000.0,480626.0,-100626.0,150.0,3,2,Appartements,Tunis,La Marsa
+1844,276000.0,302226.0,-26226.0,141.0,3,2,Appartements,Sousse,Sousse Jawhara
+1963,235000.0,197748.0,37252.0,154.0,4,2,Maisons et Villas,Sousse,Sousse Riadh
+1991,168000.0,198726.0,-30726.0,105.0,2,1,Appartements,Sousse,Sousse Jawhara
+1378,50000.0,57274.0,-7274.0,100.0,3,1,Maisons et Villas,Le kef,Djerissa
+3317,130000.0,181865.0,-51865.0,130.0,3,1,Maisons et Villas,Tunis,Autres villes
+1461,95000.0,147619.0,-52619.0,112.0,3,1,Maisons et Villas,Mahdia,Mahdia
+1419,75000.0,131447.0,-56447.0,115.0,2,1,Appartements,Mahdia,Autres villes
+2458,128000.0,206225.0,-78225.0,200.0,2,1,Maisons et Villas,Nabeul,Hammamet
+572,220000.0,196828.0,23172.0,117.0,2,1,Appartements,Ariana,Ariana Ville
+3244,100000.0,189590.0,-89590.0,87.0,3,1,Appartements,Tunis,Tunis
+2077,155000.0,172213.0,-17213.0,70.0,2,1,Appartements,Sousse,Akouda
+3232,185000.0,194904.0,-9904.0,94.0,2,1,Appartements,Tunis,L'aouina
+1192,220000.0,215288.0,4712.0,320.0,9,2,Maisons et Villas,Kasserine,Sbiba
