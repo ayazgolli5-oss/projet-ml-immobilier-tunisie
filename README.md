@@ -1,6 +1,6 @@
 # Mini-projet Machine Learning — Estimation du prix de l'immobilier en Tunisie
 
-ISI du Kef — L3 — Machine Learning (Mme Raouia Bouabdallah) — 2025-2026
+
 
 Prédiction du prix des appartements et maisons mis en vente en Tunisie, à partir de leur surface, du nombre de pièces et de salles de bain, et de leur emplacement (gouvernorat et ville). Le projet couvre toute la chaîne : analyse exploratoire, modèle scikit-learn, API Flask et application web.
 
